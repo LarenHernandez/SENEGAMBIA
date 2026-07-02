@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teranga · Senegal & Gambia — 10–27 julio 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#10312D;        /* deep Casamance teal-green — structure */
+    --ink-2:#0A2320;
+    --paper:#F4EDDD;      /* warm sand */
+    --paper-2:#EDE3CE;
+    --card:#FBF7EC;
+    --saffron:#E39B2E;    /* piragua yellow */
+    --clay:#B4472B;       /* painted-hull red */
+    --teal:#1F6E63;       /* river teal — links */
+    --teal-soft:#2E8377;
+    --muted:#6E6350;      /* warm secondary text */
+    --line:#D8CBAF;
+    --ink-line:rgba(244,237,221,.16);
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Newsreader",Georgia,serif;font-size:18px;line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,.disp{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+  .mono{font-family:"Space Mono",ui-monospace,monospace}
+  a{color:var(--teal);text-decoration:none}
+  a:hover{text-decoration:underline}
+  img{max-width:100%}
+
+  /* ---- batik divider ---- */
+  .batik{height:16px;width:100%;
+    background-image:
+      linear-gradient(135deg,var(--saffron) 25%,transparent 25%),
+      linear-gradient(225deg,var(--saffron) 25%,transparent 25%),
+      linear-gradient(45deg,var(--clay) 25%,transparent 25%),
+      linear-gradient(315deg,var(--clay) 25%,var(--teal) 25%);
+    background-position:8px 0,8px 0,0 0,0 0;
+    background-size:16px 16px;background-repeat:repeat-x;
+    opacity:.9;
+  }
+
+  /* ---- nav ---- */
+  nav{position:sticky;top:0;z-index:50;background:var(--ink);color:var(--paper);
+    border-bottom:1px solid var(--ink-line)}
+  .nav-in{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;
+    gap:6px;padding:12px 20px;flex-wrap:wrap}
+  .brand{font-family:"Space Grotesk";font-weight:700;font-size:18px;letter-spacing:.02em;
+    margin-right:auto;color:var(--saffron)}
+  .brand span{color:var(--paper);font-weight:500}
+  nav a{color:var(--paper);font-family:"Space Mono";font-size:12.5px;text-transform:uppercase;
+    letter-spacing:.06em;padding:6px 10px;border-radius:20px;opacity:.75}
+  nav a:hover{opacity:1;text-decoration:none;background:var(--ink-line)}
+
+  /* ---- hero ---- */
+  header.hero{background:var(--ink);color:var(--paper);padding:64px 20px 72px;position:relative;overflow:hidden}
+  .hero-in{max-width:var(--maxw);margin:0 auto;position:relative;z-index:2}
+  .eyebrow{font-family:"Space Mono";font-size:13px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--saffron);margin:0 0 18px}
+  .hero h1{font-size:clamp(42px,8vw,86px);font-weight:700;margin:0;color:var(--paper)}
+  .hero h1 em{font-style:normal;color:var(--saffron)}
+  .hero .route{font-family:"Space Mono";font-size:clamp(14px,2.6vw,19px);margin:22px 0 0;
+    color:var(--paper);opacity:.85;letter-spacing:.02em}
+  .hero .route b{color:var(--saffron)}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:38px;
+    padding-top:28px;border-top:1px solid var(--ink-line)}
+  .hm{min-width:120px}
+  .hm .k{font-family:"Space Mono";font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+  .hm .v{font-family:"Space Grotesk";font-size:22px;font-weight:600;margin-top:4px}
+  .hero .baobab{position:absolute;right:-40px;bottom:-30px;width:min(360px,42vw);opacity:.14;z-index:1}
+
+  /* ---- layout ---- */
+  section{padding:66px 20px}
+  .wrap{max-width:var(--maxw);margin:0 auto}
+  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:8px;flex-wrap:wrap}
+  .sec-num{font-family:"Space Mono";color:var(--clay);font-size:14px;letter-spacing:.1em}
+  .sec-head h2{font-size:clamp(30px,5vw,46px);margin:0}
+  .sec-sub{color:var(--muted);max-width:60ch;margin:6px 0 40px;font-size:17px}
+  .alt{background:var(--paper-2, #EDE3CE)}
+
+  /* ---- boarding-pass / logistics cards ---- */
+  .pass{background:var(--card);border:1.5px solid var(--ink);border-radius:14px;
+    overflow:hidden;display:flex;box-shadow:6px 6px 0 rgba(16,49,45,.12)}
+  .pass .stub{background:var(--ink);color:var(--paper);padding:20px 16px;
+    display:flex;flex-direction:column;justify-content:space-between;min-width:92px;
+    writing-mode:vertical-rl;transform:rotate(180deg);text-align:center}
+  .pass .stub .mono{writing-mode:vertical-rl}
+  .pass .body{padding:22px 24px;flex:1}
+  .pass .type{font-family:"Space Mono";font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--clay)}
+  .pass .headline{font-family:"Space Grotesk";font-weight:700;font-size:26px;margin:8px 0 4px}
+  .leg{display:flex;align-items:center;gap:18px;margin:14px 0 4px;flex-wrap:wrap}
+  .leg .pt{font-family:"Space Grotesk"}
+  .leg .code{font-size:30px;font-weight:700}
+  .leg .time{font-family:"Space Mono";font-size:15px;color:var(--muted)}
+  .leg .arrow{flex:1;min-width:60px;height:1px;background:var(--line);position:relative}
+  .leg .arrow::after{content:"✈";position:absolute;right:-4px;top:-11px;color:var(--teal);font-size:15px}
+  .leg.ground .arrow::after{content:"🚌";top:-10px;font-size:13px}
+  .leg.sea .arrow::after{content:"⛴";top:-10px;font-size:13px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .fields{display:flex;flex-wrap:wrap;gap:8px 34px;margin-top:12px;
+    border-top:1px dashed var(--line);padding-top:14px}
+  .f .k{font-family:"Space Mono";font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .f .v{font-family:"Space Mono";font-size:15px;font-weight:700;color:var(--ink)}
+  .tag{display:inline-block;font-family:"Space Mono";font-size:11px;letter-spacing:.08em;
+    text-transform:uppercase;padding:3px 9px;border-radius:20px;font-weight:700}
+  .tag.ok{background:rgba(31,110,99,.15);color:var(--teal)}
+  .tag.warn{background:rgba(180,71,43,.14);color:var(--clay)}
+
+  /* ---- contacts ---- */
+  .contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
+  .contact{background:var(--ink);color:var(--paper);border-radius:12px;padding:20px 22px}
+  .contact .role{font-family:"Space Mono";font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--saffron)}
+  .contact .name{font-family:"Space Grotesk";font-weight:600;font-size:21px;margin:6px 0 2px}
+  .contact .phone{font-family:"Space Mono";font-size:16px}
+  .contact a{color:var(--paper)}
+
+  /* ---- transports mini ---- */
+  .tp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+  .tp .item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+  .tp .item h4{margin:0 0 4px;font-size:19px}
+  .tp .item .mode{font-family:"Space Mono";font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin-bottom:8px}
+  .tp .item p{margin:0;font-size:15.5px;color:var(--muted)}
+
+  /* ---- stays ---- */
+  .stays{margin-top:20px;border-left:2px solid var(--line);padding-left:0}
+  .stay{display:grid;grid-template-columns:150px 1fr auto;gap:8px 20px;align-items:center;
+    padding:16px 0 16px 24px;border-bottom:1px solid var(--line);position:relative}
+  .stay::before{content:"";position:absolute;left:-7px;top:24px;width:12px;height:12px;border-radius:50%;
+    background:var(--saffron);border:2px solid var(--ink)}
+  .stay.pending::before{background:var(--paper);border-style:dashed;border-color:var(--clay)}
+  .stay .when{font-family:"Space Mono";font-size:13px;color:var(--muted)}
+  .stay .name{font-family:"Space Grotesk";font-weight:600;font-size:18px}
+  .stay .name small{display:block;font-family:"Newsreader";font-weight:400;color:var(--muted);font-size:14px}
+  .stay .place{font-family:"Space Mono";font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+
+  /* ---- itinerary ---- */
+  .days{margin-top:10px}
+  .day{border-bottom:1px solid var(--line)}
+  .day summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:70px 1fr auto;
+    gap:18px;align-items:center;padding:20px 4px}
+  .day summary::-webkit-details-marker{display:none}
+  .day .n{font-family:"Space Grotesk";font-weight:700;font-size:34px;color:var(--ink);line-height:1}
+  .day .n small{display:block;font-family:"Space Mono";font-weight:400;font-size:11px;color:var(--clay);letter-spacing:.08em}
+  .day .title{font-family:"Space Grotesk";font-weight:500;font-size:19px}
+  .day .loc{font-family:"Space Mono";font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-top:3px}
+  .day .chev{font-family:"Space Mono";color:var(--muted);font-size:22px;transition:transform .25s}
+  .day[open] .chev{transform:rotate(45deg)}
+  .day .detail{padding:0 4px 26px 92px}
+  .day .detail p.lead{margin:0 0 16px;color:var(--muted)}
+  .stops{list-style:none;padding:0;margin:0}
+  .stops li{padding:12px 0;border-top:1px dotted var(--line)}
+  .stops li h5{margin:0 0 3px;font-family:"Space Grotesk";font-weight:600;font-size:16.5px}
+  .stops li p{margin:0;font-size:15.5px;color:var(--muted)}
+  .stops li p + p{margin-top:12px}
+  .stops li .note{display:inline-block;margin-top:8px;font-size:13px;color:var(--teal);font-family:"Space Mono"}
+  .stops li .badge{font-family:"Space Mono";font-size:10px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--clay);border:1px solid var(--clay);border-radius:12px;padding:1px 7px;margin-left:6px}
+  .todo{background:rgba(227,155,46,.14);border:1px dashed var(--saffron);border-radius:10px;
+    padding:14px 16px;font-size:15px;color:var(--muted)}
+  .todo b{color:var(--ink);font-family:"Space Grotesk"}
+  @media(max-width:560px){
+    .day .detail{padding-left:4px}
+    .day summary{grid-template-columns:56px 1fr auto}
+  }
+
+  /* ---- guides / context accordions ---- */
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:14px;overflow:hidden}
+  .guide summary{list-style:none;cursor:pointer;padding:18px 22px;display:flex;align-items:center;gap:14px}
+  .guide summary::-webkit-details-marker{display:none}
+  .guide summary .g-t{font-family:"Space Grotesk";font-weight:600;font-size:20px;flex:1}
+  .guide summary .chev{font-family:"Space Mono";color:var(--muted);font-size:22px;transition:transform .25s}
+  .guide[open] summary .chev{transform:rotate(45deg)}
+  .guide summary .pin{font-family:"Space Mono";font-size:11px;color:var(--clay);letter-spacing:.08em;text-transform:uppercase}
+  .guide .g-body{padding:2px 24px 26px;max-width:70ch}
+  .guide .g-body p{margin:0 0 16px}
+  .guide .g-body .place{margin-top:22px}
+  .guide .g-body .place h4{font-family:"Space Grotesk";font-size:18px;margin:0 0 6px;color:var(--ink)}
+  .guide .g-body .place h4 .tiny{font-family:"Space Mono";font-weight:400;font-size:11px;color:var(--teal);letter-spacing:.06em;text-transform:uppercase}
+  .guide .g-body hr{border:none;border-top:1px solid var(--line);margin:24px 0}
+
+  .essay .g-body{max-width:70ch}
+  .essay .g-body h4{font-family:"Space Grotesk";font-size:19px;margin:26px 0 8px;color:var(--clay)}
+  .essay .g-body .drop::first-letter{font-family:"Space Grotesk";font-weight:700;font-size:3.1em;
+    float:left;line-height:.8;padding:6px 10px 0 0;color:var(--teal)}
+  .essay .g-body p.fact{border-left:3px solid var(--saffron);padding-left:15px;font-size:15px;
+    color:var(--muted);font-style:italic}
+  .essay .g-body ul.facts{list-style:none;padding:0;margin:8px 0 0}
+  .essay .g-body ul.facts li{border-left:3px solid var(--saffron);padding:4px 0 4px 15px;
+    margin-bottom:14px;font-size:15px;color:var(--muted);font-style:italic}
+
+  /* ---- footer ---- */
+  footer{background:var(--ink);color:var(--paper);padding:48px 20px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;align-items:flex-end}
+  footer .mono{opacity:.7;font-size:13px}
+  footer .big{font-family:"Space Grotesk";font-weight:700;font-size:26px;color:var(--saffron)}
+
+  /* ---- gastronomía ---- */
+  .dishes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:26px}
+  .dish{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .dish .kind{font-family:"Space Mono";font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin-bottom:6px}
+  .dish h4{font-family:"Space Grotesk";font-size:21px;margin:0 0 2px}
+  .dish h4 .orig{display:block;font-family:"Newsreader";font-style:italic;font-weight:400;font-size:14.5px;color:var(--muted);margin-top:2px}
+  .dish p{margin:10px 0 0;font-size:15px;color:var(--muted)}
+  .dish.feature{background:var(--ink);color:var(--paper);grid-column:1/-1}
+  .dish.feature h4{color:var(--paper);font-size:26px}
+  .dish.feature h4 .orig{color:rgba(244,237,221,.7)}
+  .dish.feature p{color:rgba(244,237,221,.82)}
+  .dish.feature .kind{color:var(--saffron)}
+
+  @media(max-width:720px){
+    .grid-2{grid-template-columns:1fr}
+    .stay{grid-template-columns:1fr;gap:4px}
+    .stay .place{justify-self:start}
+  }
+
+  /* ---- MÓVIL: legibilidad y reflujo ---- */
+  @media(max-width:600px){
+    body{font-size:17px}
+    section{padding:44px 16px}
+    .batik{height:12px;background-size:12px 12px}
+
+    /* nav en una sola línea con scroll horizontal */
+    .nav-in{flex-wrap:nowrap;overflow-x:auto;gap:2px;padding:10px 14px;
+      -webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .nav-in::-webkit-scrollbar{display:none}
+    .brand{margin-right:12px;flex:0 0 auto;font-size:16px}
+    nav a{flex:0 0 auto;padding:6px 9px;font-size:12px}
+
+    /* hero */
+    header.hero{padding:48px 16px 52px}
+    .hero-meta{gap:14px 26px;margin-top:28px;padding-top:22px}
+    .hm{min-width:calc(50% - 13px)}
+    .hm .v{font-size:19px}
+
+    .sec-head{gap:10px}
+    .sec-sub{margin-bottom:28px;font-size:16px}
+
+    /* tarjetas billete: el lomo pasa a barra superior horizontal */
+    .pass{flex-direction:column;box-shadow:4px 4px 0 rgba(16,49,45,.12)}
+    .pass .stub{writing-mode:horizontal-tb;transform:none;min-width:0;width:100%;
+      flex-direction:row;justify-content:flex-start;gap:8px;
+      padding:9px 16px;text-align:left;letter-spacing:.14em}
+    .pass .stub .mono{writing-mode:horizontal-tb;font-size:11px}
+    .pass .body{padding:18px 18px}
+    .pass .headline{font-size:22px}
+    .leg{gap:10px}
+    .leg .code{font-size:24px}
+    .leg .time{font-size:13px}
+    .fields{gap:8px 24px}
+
+    /* logística: contactos y transportes a una columna */
+    .contacts,.tp{grid-template-columns:1fr}
+
+    /* itinerario: número más contenido y detalle a ancho completo */
+    .day summary{grid-template-columns:46px 1fr auto;gap:12px;padding:18px 2px}
+    .day .n{font-size:28px}
+    .day .detail{padding:0 2px 22px 2px}
+    .stops li h5{font-size:16px}
+
+    /* gastronomía y guías */
+    .dishes{grid-template-columns:1fr}
+    .dish.feature h4{font-size:22px}
+    .guide summary{padding:16px 18px}
+    .guide .g-body{padding:2px 18px 22px}
+    .essay .g-body .drop::first-letter{font-size:2.6em}
+
+    footer .wrap{flex-direction:column;align-items:flex-start}
+    footer .mono[style]{text-align:left!important}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <div class="brand">Teranga<span> · SN + GM</span></div>
+    <a href="#logistica">Logística</a>
+    <a href="#alojamientos">Alojamientos</a>
+    <a href="#itinerario">Itinerario</a>
+    <a href="#gastronomia">Gastronomía</a>
+    <a href="#contexto">Contexto</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-in">
+    <p class="eyebrow">Diario de ruta · 20 días · 2 viajeros</p>
+    <h1>Senegal <em>&</em> Gambia</h1>
+    <p class="route"><b>Dakar</b> → Casamance → Gambia → Saint-Louis → <b>Dakar</b></p>
+    <div class="hero-meta">
+      <div class="hm"><div class="k">Salida</div><div class="v">Jue 9 jul</div></div>
+      <div class="hm"><div class="k">Regreso</div><div class="v">Mar 28 jul</div></div>
+      <div class="hm"><div class="k">Noches</div><div class="v">19</div></div>
+      <div class="hm"><div class="k">Viajeros</div><div class="v">Laren · Naroa</div></div>
+      <div class="hm"><div class="k">Moneda</div><div class="v">XOF / GMD</div></div>
+    </div>
+  </div>
+</header>
+<div class="batik"></div>
+
+<!-- ============ LOGÍSTICA ============ -->
+<section id="logistica">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">01</span><h2>Logística</h2></div>
+    <p class="sec-sub">Todo el trayecto puerta a puerta: bus a Barcelona, vuelos, ferry, transportes por tierra, la vuelta desde Madrid y los contactos clave.</p>
+
+    <!-- IDA -->
+    <h3 style="font-size:15px;font-family:'Space Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin:0 0 16px">Ida — hasta Dakar</h3>
+    <div class="grid-2">
+      <div class="pass">
+        <div class="stub"><span class="mono">IDA · ALSA</span></div>
+        <div class="body">
+          <div class="type">Bus · a Barcelona</div>
+          <div class="headline">Vitoria-Gasteiz → Barcelona</div>
+          <div class="leg ground">
+            <div class="pt"><div class="code">VIT</div><div class="time">11:30</div></div>
+            <div class="arrow"></div>
+            <div class="pt" style="text-align:right"><div class="code">BCN</div><div class="time">19:00</div></div>
+          </div>
+          <div class="fields">
+            <div class="f"><div class="k">Fecha</div><div class="v">jue 9 jul</div></div>
+            <div class="f"><div class="k">Llegada</div><div class="v">Barcelona Sants</div></div>
+            <div class="f"><div class="k">Pasajeros</div><div class="v">Laren y Naroa</div></div>
+          </div>
+          <p style="margin:14px 0 0"><span class="tag ok">Confirmado</span> &nbsp; Noche en Barcelona <span class="tag warn">alojamiento por confirmar</span></p>
+        </div>
+      </div>
+
+      <div class="pass">
+        <div class="stub"><span class="mono">IDA · VUELING</span></div>
+        <div class="body">
+          <div class="type">Vuelo de ida</div>
+          <div class="headline">Barcelona → Dakar</div>
+          <div class="leg">
+            <div class="pt"><div class="code">BCN</div><div class="time">16:25</div></div>
+            <div class="arrow"></div>
+            <div class="pt" style="text-align:right"><div class="code">DSS</div><div class="time">19:40</div></div>
+          </div>
+          <div class="fields">
+            <div class="f"><div class="k">Fecha</div><div class="v">vie 10 jul</div></div>
+            <div class="f"><div class="k">Duración</div><div class="v">5h 15m · directo</div></div>
+          </div>
+          <p style="margin:14px 0 0"><span class="tag ok">Reserva confirmada</span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ferry -->
+    <h3 style="font-size:15px;font-family:'Space Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin:34px 0 16px">Ferry a Casamance</h3>
+    <div class="pass">
+      <div class="stub"><span class="mono">COSAMA · CABINA ×2</span></div>
+      <div class="body">
+        <div class="type">Travesía nocturna · ~14 h</div>
+        <div class="headline">Dakar → Ziguinchor</div>
+        <div class="leg sea">
+          <div class="pt"><div class="code">DKR</div><div class="time">Salida 20:00</div></div>
+          <div class="arrow"></div>
+          <div class="pt" style="text-align:right"><div class="code">ZIG</div><div class="time">Mañana del 15</div></div>
+        </div>
+        <div class="fields">
+          <div class="f"><div class="k">Barco</div><div class="v">Aline Sitoé Diatta</div></div>
+          <div class="f"><div class="k">Salida</div><div class="v">14/07/2026 · 20:00</div></div>
+          <div class="f"><div class="k">Embarque</div><div class="v">15:00 – 19:00</div></div>
+          <div class="f"><div class="k">Camarote</div><div class="v">Cabina 2 pers.</div></div>
+          <div class="f"><div class="k">Pasajeros</div><div class="v">Laren y Naroa</div></div>
+        </div>
+        <p style="margin:14px 0 0"><span class="tag ok">Confirmado</span> &nbsp; Ticket comprado por <b>Doudou Tamba</b> (ver contactos).</p>
+      </div>
+    </div>
+
+    <!-- Transportes tierra -->
+    <h3 style="font-size:15px;font-family:'Space Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin:34px 0 6px">Por tierra</h3>
+    <div class="tp">
+      <div class="item">
+        <div class="mode">Sept-place · día 18</div>
+        <h4>Ziguinchor → Gambia</h4>
+        <p>Sept-place hasta la frontera. Se cruza a pie y se coge otro sept-place al otro lado hasta el hotel. Sin reserva previa — se toma en el momento.</p>
+      </div>
+      <div class="item">
+        <div class="mode">Bus Dem Dikk · días 23 y 25</div>
+        <h4>Dakar ↔ Saint-Louis</h4>
+        <p>Autobús Dem Dikk. Todavía sin comprar: se saca el billete en el momento, en la estación.</p>
+      </div>
+    </div>
+
+    <!-- Vuelta -->
+    <h3 style="font-size:15px;font-family:'Space Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin:34px 0 16px">Vuelta — desde Dakar</h3>
+    <div class="grid-2">
+      <div class="pass">
+        <div class="stub"><span class="mono">VUELTA · IBERIA</span></div>
+        <div class="body">
+          <div class="type">Vuelo de vuelta · las dos</div>
+          <div class="headline">Dakar → Madrid</div>
+          <div class="leg">
+            <div class="pt"><div class="code">DSS</div><div class="time">27 jul · 19:45</div></div>
+            <div class="arrow"></div>
+            <div class="pt" style="text-align:right"><div class="code">MAD</div><div class="time">28 jul · 02:10</div></div>
+          </div>
+          <div class="fields">
+            <div class="f"><div class="k">Tipo</div><div class="v">Directo · madrugada</div></div>
+            <div class="f"><div class="k">Pasajeros</div><div class="v">Laren y Naroa</div></div>
+          </div>
+          <p style="margin:14px 0 0"><span class="tag ok">Confirmada</span></p>
+        </div>
+      </div>
+
+      <div class="pass">
+        <div class="stub"><span class="mono">28 JUL · NAROA</span></div>
+        <div class="body">
+          <div class="type">Vuelo · solo Naroa</div>
+          <div class="headline">Madrid → Alicante</div>
+          <div class="leg">
+            <div class="pt"><div class="code">MAD</div><div class="time">07:55</div></div>
+            <div class="arrow"></div>
+            <div class="pt" style="text-align:right"><div class="code">ALC</div><div class="time">09:10</div></div>
+          </div>
+          <div class="fields">
+            <div class="f"><div class="k">Fecha</div><div class="v">mar 28 jul</div></div>
+            <div class="f"><div class="k">Tipo</div><div class="v">Directo · Iberia</div></div>
+            <div class="f"><div class="k">Pasajera</div><div class="v">Naroa</div></div>
+          </div>
+          <p style="margin:14px 0 0"><span class="tag ok">Confirmada</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="tp" style="margin-top:18px">
+      <div class="item">
+        <div class="mode">Bus · madrugada del 28 · solo Laren</div>
+        <h4>Madrid → destino de Laren</h4>
+        <p>Tras aterrizar en Madrid de madrugada, Laren sigue en bus. <b>Billete todavía por reservar</b> — falta compañía, hora y destino.</p>
+      </div>
+    </div>
+
+    <!-- Contactos -->
+    <h3 style="font-size:15px;font-family:'Space Mono';letter-spacing:.14em;text-transform:uppercase;color:var(--clay);margin:34px 0 6px">Contactos clave</h3>
+    <div class="contacts">
+      <div class="contact">
+        <div class="role">Guía · Casamance</div>
+        <div class="name">Pierre Lambal</div>
+        <div class="phone"><a href="tel:+221782698474">+221 78 269 84 74</a></div>
+        <p class="mono" style="font-size:12px;opacity:.6;margin:8px 0 0">Rey diola en Oussouye · ruta en bici a Mlomp</p>
+      </div>
+      <div class="contact">
+        <div class="role">Ferry · gestión ticket</div>
+        <div class="name">Doudou Tamba</div>
+        <div class="phone"><a href="tel:+221776530427">+221 77 653 04 27</a></div>
+        <p class="mono" style="font-size:12px;opacity:.6;margin:8px 0 0">Compró la cabina Dakar → Ziguinchor</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="batik"></div>
+
+<!-- ============ ALOJAMIENTOS ============ -->
+<section id="alojamientos" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Alojamientos</h2></div>
+    <p class="sec-sub">Reservas confirmadas por orden cronológico. Los tramos marcados en rojo aún no tienen alojamiento asignado.</p>
+    <div class="stays">
+      <div class="stay pending">
+        <div class="when">9 jul · noche</div>
+        <div class="name">Por confirmar<small>Antes del vuelo a Dakar del día 10</small></div>
+        <div class="place">Barcelona</div>
+      </div>
+      <div class="stay">
+        <div class="when">10 – 14 jul · 4 noches</div>
+        <div class="name">Hotel du Plateau</div>
+        <div class="place">Dakar</div>
+      </div>
+      <div class="stay">
+        <div class="when">14 jul · noche</div>
+        <div class="name">Ferry Aline Sitoé Diatta<small>Cabina 2 pers. · en travesía</small></div>
+        <div class="place">Dakar → Ziguinchor</div>
+      </div>
+      <div class="stay">
+        <div class="when">15 – 16 jul · 1 noche</div>
+        <div class="name">Kër Adja</div>
+        <div class="place">Ziguinchor</div>
+      </div>
+      <div class="stay">
+        <div class="when">16 – 17 jul · 1 noche</div>
+        <div class="name">Campement Emanaye</div>
+        <div class="place">Oussouye</div>
+      </div>
+      <div class="stay">
+        <div class="when">17 – 18 jul · 1 noche</div>
+        <div class="name">Kër Adja</div>
+        <div class="place">Ziguinchor</div>
+      </div>
+      <div class="stay">
+        <div class="when">18 – 22 jul · 4 noches</div>
+        <div class="name">Bamboo Village Resort</div>
+        <div class="place">Kololi (Gambia)</div>
+      </div>
+      <div class="stay pending">
+        <div class="when">22 jul · noche</div>
+        <div class="name">Por confirmar<small>Vuelta de Gambia a Dakar</small></div>
+        <div class="place">Dakar</div>
+      </div>
+      <div class="stay">
+        <div class="when">23 – 25 jul · 2 noches</div>
+        <div class="name">Chambre climatisée<small>SDB privée · cocina equipada · breakfast</small></div>
+        <div class="place">Saint-Louis</div>
+      </div>
+      <div class="stay pending">
+        <div class="when">25 – 27 jul · 2 noches</div>
+        <div class="name">Por confirmar<small>Últimos días: Dakar, Ngor/Yoff y salida</small></div>
+        <div class="place">Dakar</div>
+      </div>
+    </div>
+    <p style="margin-top:22px;font-size:15px;color:var(--muted)">Nota: quedan noches <b>sin reservar</b> — la del 9 en Barcelona, la del 22 en Dakar (vuelta de Gambia) y las del 25 al 27 en Dakar. La zona de Casamance está cubierta con Kër Adja (Ziguinchor) y Campement Emanaye (Oussouye). Repasar los tramos <span class="tag warn">por confirmar</span> antes de salir.</p>
+  </div>
+</section>
+
+<div class="batik"></div>
+
+<!-- ============ ITINERARIO ============ -->
+<section id="itinerario">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Itinerario día a día</h2></div>
+    <p class="sec-sub">Toca cada día para desplegar el detalle. Cada parada lleva toda su información aquí mismo, para leerla estando en el sitio. Dakar, Gorée, Ziguinchor, Oussouye y Gambia están detallados; falta terminar Saint-Louis.</p>
+
+    <div class="days">
+
+      <details class="day" open>
+        <summary><div class="n">9<small>JUE JUL</small></div><div><div class="title">Vitoria → Barcelona (Alsa)</div><div class="loc">Barcelona · noche</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Bus Alsa desde Vitoria-Gasteiz (11:30) con llegada a Barcelona Sants a las 19:00. Noche en Barcelona antes del vuelo a Dakar del día siguiente.</p>
+          <ul class="stops">
+            <li><h5>Bus Alsa <span class="badge">Vitoria-Gasteiz → Barcelona Sants</span></h5>
+              <p>Salida 11:30 de la estación de autobuses de Vitoria (Plaza Euskaltzaindia s/n), llegada 19:00 a la estación de Barcelona Sants. Pasajeras: Laren y Naroa.</p></li>
+            <li><h5>Noche en Barcelona <span class="badge">por confirmar</span></h5>
+              <p>Alojamiento todavía sin reservar. Al día siguiente, vuelo BCN → Dakar a las 16:25.</p></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">10<small>VIE JUL</small></div><div><div class="title">Llegada a Dakar</div><div class="loc">Dakar</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Aterrizaje a las 19:40 en DSS. Traslado al Hotel du Plateau, cenar algo cerca y descansar. Día de amortiguación tras el vuelo.</p>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">11<small>SÁB JUL</small></div><div><div class="title">Dakar: centro colonial y mercados</div><div class="loc">Plateau · Medina · Soumbédioune</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Día de ciudad: del corazón colonial del Plateau a la Medina y el Dakar lebou de la costa al atardecer.</p>
+          <ul class="stops">
+            <li><h5>Place de l'Indépendance <span class="badge">Plateau</span></h5>
+              <p>Es el centro simbólico de Dakar, la plaza desde la que se organizó la ciudad colonial francesa. No es especialmente grande ni espectacular en sí misma, pero es el punto de referencia desde el que todo el Plateau se orienta. Aquí está la sede del gobierno, los bancos principales, los edificios administrativos heredados del África Occidental Francesa. La arquitectura es la del poder colonial: sólida, imponente, construida para durar y para impresionar.</p>
+              <p>Lo interesante no es la plaza en sí sino lo que representa: estáis parados en el centro del que fue el mayor imperio colonial francés en África, administrado desde aquí durante décadas. Hoy es una plaza con tráfico, vendedores ambulantes y gente que va a lo suyo, que es exactamente lo que tiene que ser.</p></li>
+
+            <li><h5>Marché Kermel <span class="badge">mercado</span></h5>
+              <p>Mercado cubierto en un edificio circular de hierro forjado del siglo XIX, restaurado tras un incendio en los 90. Antes tenía dos pisos, pero desde el incendio solo funciona el inferior. Vende principalmente flores, frutas, verduras y algo de artesanía. Es más tranquilo, más manejable, más fotogénico. Frecuentado por expatriados y la clase media dakaroise tanto como por turistas. Si Sandaga es el mercado para entender la ciudad, Kermel es el mercado para respirar un momento dentro de ella.</p></li>
+
+            <li><h5>Cathédrale du Souvenir Africain <span class="badge">1936</span></h5>
+              <p>Inaugurada en 1936, es la catedral católica de Dakar en un país 96% musulmán. El nombre completo es Cathédrale du Souvenir Africain, la catedral del recuerdo africano, un nombre que los franceses pusieron pensando en los soldados africanos muertos en la Primera Guerra Mundial luchando por Francia.</p></li>
+
+            <li><h5>Marché Sandaga <span class="badge">Plateau · Medina</span></h5>
+              <p>El mercado más conocido de Dakar y probablemente el más caótico. Está en el límite entre el Plateau y la Medina, que no es casualidad: es el punto de contacto entre la ciudad colonial ordenada y el barrio africano que creció a su lado. Vende de todo: telas, electrónica, zapatos, especias, objetos religiosos, souvenirs. La presión sobre el turista aquí es real, más que en cualquier mercado que vais a ver en Casamance o Gambia. No es un sitio para ir con prisas ni con la guardia baja, pero tampoco hay que evitarlo: es Dakar en estado puro, ruidoso, denso, vivo. Para telas hay mejores opciones como el HLM, pero para entender el pulso comercial de la ciudad Sandaga es insustituible.</p></li>
+
+            <li><h5>La Medina <span class="badge">barrio</span></h5>
+              <p>No es un monumento ni un mercado sino un barrio entero, y merece tiempo propio. Los franceses lo construyeron en 1914 tras una epidemia de peste, pero la epidemia fue el pretexto, no la causa. Llevaban años queriendo separar la ciudad europea de la africana y la peste les dio la justificación sanitaria que necesitaban para hacerlo sin que sonara a lo que era: una segregación urbana en toda regla.</p>
+              <p>Lo que hicieron fue desalojar a toda la población africana del Plateau, donde vivían mezclados con los colonos, y reubicarlos dos kilómetros al norte en un terreno sin infraestructura, sin agua corriente, sin nada. De un día para otro miles de personas fueron trasladadas a lo que era básicamente un descampado y se les dijo que construyeran ahí. El Plateau quedó para los europeos. La Medina para los africanos. Dos ciudades en una, con una frontera invisible pero muy real entre ellas.</p>
+              <p>Hoy es el barrio más denso y vivo de Dakar, donde vive la mayoría de la población wolof de la ciudad. Calles estrechas, talleres de costura, mecánicos, vendedores de attaya, mezquitas en cada esquina. No hay nada que ver en el sentido turístico, que es exactamente el punto: es donde ocurre Dakar de verdad, sin filtros. Lo que hace especial pasear por aquí es saber que este barrio no creció orgánicamente sino que fue creado por decreto colonial, y que a pesar de ese origen acabó siendo el corazón real de la ciudad.</p></li>
+
+            <li><h5>Grande Mosquée de Dakar <span class="badge">1964</span></h5>
+              <p>Inaugurada en 1964, es la mezquita principal de Dakar y una de las más grandes de África occidental. La financió el rey Hassan II de Marruecos como gesto de solidaridad islámica con el Senegal recién independizado, y se nota: la arquitectura es magrebí pura, con minarete de estilo marroquí que desentona deliberadamente con todo lo que lo rodea en la Medina. Esa mezcla es en sí misma un dato: el islam senegalés sufí tiene poco que ver con el islam marroquí más ortodoxo, pero la mezquita es un regalo político y religioso que se aceptó sin fricción. Se puede entrar fuera de horas de oración, con ropa adecuada y descalzos. El interior es silencioso y fresco, un contraste total con el ruido de la Medina en la calle.</p></li>
+
+            <li><h5>Soumbédioune + mercado de artesanía <span class="badge">tarde</span></h5>
+              <p>No es un puerto pesquero en sentido estricto sino una playa urbana donde conviven pescadores lebou con el mercado de artesanía más conocido de Dakar justo al lado. La actividad pesquera es más visible por la tarde cuando regresan las piraguas, no al amanecer como en Yoff o Kayar. Al atardecer la playa se llena de piraguas coloridas varadas en la arena, pescadores descargando, mujeres procesando el pescado. Es una escena completamente distinta al Dakar colonial del Plateau que habréis visto por la mañana: aquí estáis en el Dakar lebou, el que existía antes de que llegara nadie.</p>
+              <p>El mercado de artesanía, pegado a la playa, es el más organizado de Dakar. Tallas de madera, máscaras, joyas, telas, objetos en cuero. A diferencia de Sandaga no hay presión agresiva: los vendedores están en sus puestos y se puede mirar con tranquilidad. Los precios son negociables, como en todo Senegal, pero el punto de partida es más razonable que en los mercados del centro. Lo interesante es combinarlo con la playa: ver las piraguas llegar y luego pasear por el mercado mientras baja el sol.</p></li>
+
+            <li><h5>Corniche Ouest <span class="badge">atardecer</span></h5>
+              <p>Es el paseo marítimo que bordea toda la costa occidental de la península, desde Soumbédioune hasta Ngor. No es un paseo peatonal tranquilo sino una avenida con tráfico intenso, pero la vista sobre el Atlántico desde los miradores y terrazas compensa. Al atardecer es donde va a pasear la gente de Dakar: familias, parejas, vendedores ambulantes, jóvenes jugando al fútbol en las rocas. Es uno de esos sitios donde la ciudad se relaja y se muestra sin pose.</p>
+              <p>Un detalle curioso: hay un complejo deportivo al aire libre financiado por China, construido en 2016, con máquinas de musculación, pistas de baloncesto y zonas infantiles, todo frente al mar y gratuito. Cada atardecer se llena de jóvenes entrenando con el Atlántico de fondo. Es diplomacia blanda china en África: hay cinco parques similares repartidos por las capitales provinciales del país.</p></li>
+
+            <li><h5>Place du Souvenir Africain + Sea Plaza Mall <span class="badge">cena</span></h5>
+              <p>Para cerrar el día: la Place du Souvenir Africain y el Sea Plaza Dakar Mall, el centro comercial más moderno de la ciudad, donde se puede cenar.</p></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">12<small>DOM JUL</small></div><div><div class="title">Punta oeste, aldeas lebou y laamb</div><div class="loc">Almadies · Ngor · Yoff</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Mañana en la punta más occidental de África y las aldeas lebou; tarde reservada para la lucha senegalesa si hay combate (es domingo). Si no hay lucha, se activa el Plan B.</p>
+          <ul class="stops">
+            <li><h5>Westernmost Point of Mainland Africa <span class="badge">mañana</span></h5>
+              <p>Es exactamente lo que dice el nombre: el punto más occidental del continente africano. No es un gran espectáculo, es una punta de rocas con un pequeño monumento y un cartel. Lo que tiene es el valor simbólico: estáis en el extremo del continente, con el Atlántico abierto delante y América al otro lado. Es el mismo océano que cruzaron millones de personas encadenadas en sentido contrario. No hace falta más de 20 minutos, pero merece la parada, sobre todo de mañana temprano cuando no hay nadie.</p></li>
+
+            <li><h5>Plage y barrio de Ngor <span class="badge">aldea lebou</span></h5>
+              <p>Ngor no es solo una playa, es una aldea lebou que la ciudad de Dakar ha ido rodeando sin llegar a tragarse del todo. Sigue teniendo su propia estructura comunitaria, sus tradiciones y su ritmo, completamente distinto al Dakar urbano que lo rodea. La playa es tranquila, protegida, con aguas más calmadas que el resto de la costa por la disposición de la península. Frente a la playa está la pequeña isla de Ngor, a cinco minutos en piragua, donde hay un pueblo pesquero diminuto que vale la pena cruzar si tenéis tiempo.</p></li>
+
+            <li><h5>Plage y barrio de Yoff <span class="badge">Layène</span></h5>
+              <p>Yoff es probablemente la aldea lebou mejor conservada de toda la península de Dakar. Es más grande que Ngor, con una comunidad pesquera muy activa y una identidad propia muy marcada. Tiene además una particularidad religiosa: es uno de los centros de la cofradía Layène, una orden sufí fundada aquí en el siglo XIX por Seydina Limamou Laye, a quien sus seguidores consideran una reencarnación del profeta. La mayoría de los habitantes son Layène, lo que le da al barrio un carácter espiritual y comunitario diferente al resto de Dakar.</p>
+              <p>La playa de Yoff es de las más activas de Dakar en pesca: piraguas de colores entrando y saliendo, pescado descargándose, mujeres procesando la captura en la orilla. Por la mañana temprano es el mejor momento. Es exactamente la escena que conecta con todo lo que vais a ver después en Casamance y Gambia, pero en versión urbana dakaroise.</p></li>
+
+            <li><h5>Arena Nacional de Dakar — laamb <span class="badge">Plan A · domingo</span></h5>
+              <p>Es el estadio donde se celebran los combates grandes de laamb, la lucha senegalesa. Tiene capacidad para unos 20.000 personas y cuando hay un combate importante se llena. Lo que hace especial asistir no es solo el combate en sí sino todo lo que lo rodea: los luchadores llegan acompañados de sus griots tocando tambores, con sus marabouts y hombres de confianza realizando rituales espirituales en la arena antes de empezar, untándose con aceites y recitando conjuros para protegerse y debilitar al rival. El ambiente en las gradas es de fiesta total: música, baile, gritos. El combate en sí puede durar segundos o minutos, pero la ceremonia previa dura horas. Si hay combate ese domingo 12, reservad la tarde entera.</p></li>
+
+            <li><h5>Monumento al Renacimiento Africano <span class="badge">Plan B</span></h5>
+              <p>49 metros de altura, la estatua más grande de África. La mandó construir el presidente Wade en 2010 para los 50 años de independencia. Costó 27 millones de dólares. Los líderes religiosos protestaron porque la figura femenina enseñaba demasiado; los ciudadanos, por el coste; Wade respondió que como autor intelectual le correspondía el 35% de los derechos de imagen. Es un objeto perfecto para entender la política africana poscolonial: ambición genuina, ejecución problemática y dinero público mal gastado.</p>
+              <p>La historia de quién lo construyó es la más extraña: Wade se lo encargó a Mansudae Overseas Projects, la empresa estatal norcoreana especializada en escultura monumental, la rama exportadora del aparato de propaganda de Kim Jong-il. Ha construido monumentos en más de 15 países africanos y es una de las mayores fuentes de divisas del régimen. El resultado recuerda inevitablemente al realismo socialista soviético —el hombre nuevo mirando al horizonte con el pecho fuera—, una ironía para celebrar la independencia del colonialismo que los propios senegaleses no han dejado de señalar. Se puede subir hasta la cabeza por unos 10€: las vistas son las mejores de Dakar, 360º sobre la península, el Atlántico y la ciudad. Al atardecer la luz es perfecta.</p></li>
+
+            <li><h5>Mosquée de la Divinité <span class="badge">Plan B · atardecer</span></h5>
+              <p>Está en la Corniche Ouest, construida literalmente sobre las rocas que caen al mar. La imagen desde fuera es de las más fotogénicas de Dakar: una mezquita blanca con el Atlántico rompiendo debajo. No es especialmente grande ni importante religiosamente, pero visualmente es impactante. Al atardecer, con esa luz sobre el agua, es el cierre natural del día si no hay combate. Está a pocos minutos del Monumento, en la misma zona.</p></li>
+
+            <li><h5>Place du Souvenir Africain + Sea Plaza Mall <span class="badge">cena</span></h5>
+              <p>Mismo cierre posible que el día anterior: la Place du Souvenir Africain y el Sea Plaza Dakar Mall para cenar.</p></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">13<small>LUN JUL</small></div><div><div class="title">Isla de Gorée</div><div class="loc">Île de Gorée</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Día entero en Gorée. Es muy fácil llegar: está frente a Dakar y desde el puerto (Terminal de Ferry) parte la Chaloupe de Gorée casi cada hora, con un trayecto de unos 20 minutos. Memoria de la esclavitud y arquitectura colonial. Por la tarde, reconocimiento del embarcadero de COSAMA para el ferry del día siguiente.</p>
+          <ul class="stops">
+            <li><h5>La isla de Gorée <span class="badge">contexto</span></h5>
+              <p>Gorée está a 3 km de la costa de Dakar. Durante tres siglos fue uno de los principales centros de distribución del comercio esclavista atlántico, pasando sucesivamente por manos portuguesas, holandesas y francesas. Todos querían su control por el mismo motivo: era el nodo desde el que se enviaba mano de obra forzada a las plantaciones de Brasil, el Caribe y Estados Unidos. La esclavitud se mantuvo hasta 1848, cuando Francia la abolió; cuando eso ocurrió, la isla cayó en el olvido casi de inmediato.</p>
+              <p>Lo que ocurría era sistemático y calculado. Los africanos capturados en el interior llegaban tras semanas o meses de marcha forzada encadenados. Eran clasificados por edad, sexo y condición física, pesados como mercancía y encerrados en celdas sin ventilación esperando el barco. Los que no cumplían los criterios —demasiado viejos, enfermos, con demasiado peso perdido— eran arrojados al mar. Los que pasaban la selección eran embarcados en condiciones de hacinamiento extremo, encadenados en espacios donde no podían ni incorporarse, en travesías de semanas. La mortalidad en ese Pasaje del Medio rondaba el 15-20% en los peores períodos.</p>
+              <p>Hay debate historiográfico sobre cuántas personas pasaron exactamente por Gorée —las cifras van de 15 a 30 millones según la fuente— y sobre si la Maison des Esclaves fue el punto de embarque masivo que se presenta o tuvo un papel más simbólico. Lo que no se discute es que era un nodo central del sistema y que como lugar de memoria es de los más importantes del continente. Patrimonio de la Humanidad desde 1978.</p>
+              <p>Un detalle incómodo: las <b>signares</b>, mujeres mulatas nacidas de padre europeo y madre senegalesa, de una casta especial. Los comerciantes europeos se casaban con ellas mientras estaban en la isla y al volver a Europa les dejaban sumas importantes. Muchas acabaron ricas y poderosas, participando activamente en el negocio del tráfico. Las casas más ostentosas de la isla, incluida la propia Maison des Esclaves, pertenecieron a algunas de ellas.</p></li>
+
+            <li><h5>Playa de Gorée <span class="badge">al llegar</span></h5>
+              <p>Nada más llegar en el ferry.</p></li>
+
+            <li><h5>La Casa de los Esclavos <span class="badge">1772</span></h5>
+              <p>Un edificio rojizo con doble escalera de estilo italiano que perteneció a Anna Colas Pépin, una de las más famosas signares. Se construyó en 1772 y en los años 60 se fundó aquí un museo para recordar aquel tiempo. Al fondo se encontraba la «puerta de no retorno», el último lugar que los esclavos pisaban de su tierra africana: desde allí zarpaban los barcos hacia las plantaciones del Nuevo Mundo. En la planta superior se alojaban los comerciantes; hoy es museo, donde además de explicar la historia se muestran las cadenas y grilletes con que se amarraba el cuello, muñecas y tobillos de los capturados, y las herramientas de castigo para los que osaban rebelarse.</p></li>
+
+            <li><h5>Estatua de la Liberación de la Esclavitud</h5>
+              <p>En el exterior de la Casa de los Esclavos, la escultura de un hombre y una mujer con las cadenas rotas, simbolizando el fin de la esclavitud. Fue realizada por dos descendientes de esclavos, Jean y Christian Moïsa.</p></li>
+
+            <li><h5>Museo Histórico de Gorée / Fuerte d'Estrées <span class="badge">10:00–17:00 · 500 CFA</span></h5>
+              <p>En el antiguo fuerte que construyeron los holandeses en el s. XVII, tras comprar la isla a los portugueses (no estuvieron mucho: los franceses la ocuparon poco después). En sus doce salas se recorre la historia de Senegal desde el neolítico hasta la actualidad, con mucho énfasis en la diáspora africana y el comercio de esclavos. Abre de 10:00 a 17:00 y cuesta 500 CFA (~0,76€).</p></li>
+
+            <li><h5>El Castel / Memorial Gorée-Almadies <span class="badge">punto más alto</span></h5>
+              <p>El punto más alto de la isla, una colina en el extremo sur con restos de una fortificación holandesa del s. XVII ampliada después. La subida es corta, bordeada de baobabs enormes, con pintores y vendedores a lo largo del camino. Arriba hay cañones de la Segunda Guerra Mundial que el gobierno de Vichy usó contra los aliados, a los que troncharon las bocas tras la guerra para inutilizarlos. También está el Memorial Gorée-Almadies, dedicado a las víctimas de la esclavitud. Las vistas son las mejores de la isla: Dakar entera al fondo sobre el Atlántico, y la perspectiva de lo pequeña que es Gorée frente a la ciudad que la domina.</p></li>
+
+            <li><h5>Palais du Gouverneur <span class="badge">no se entra</span></h5>
+              <p>Desde aquí se administraba la isla y se coordinaba el comercio, incluido el de esclavos. Hoy está en uso como edificio oficial y no se puede entrar, pero la explanada de delante es uno de los espacios más vivos de la isla: los niños juegan al fútbol, los ancianos se sientan a la sombra, las ovejas campan a sus anchas. El contraste más llamativo de Gorée: la sede del poder colonial reconvertida en patio de vecinos.</p></li>
+
+            <li><h5>Reconocimiento del puerto (COSAMA) <span class="badge">práctico · tarde</span></h5>
+              <p>Visita al puerto por la tarde para localizar la oficina de COSAMA, confirmar el acceso y ver cómo funciona el embarque de cara al día siguiente. Sin prisas, es solo reconocimiento previo para no llegar al ferry a ciegas.</p></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">14<small>MAR JUL</small></div><div><div class="title">Suministros y embarque</div><div class="loc">Dakar → Ferry 20:00</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Mañana libre para lo que haya quedado pendiente. Compra de provisiones para Casamance y embarque en el ferry.</p>
+          <ul class="stops">
+            <li><h5>Casino Supermarché</h5><p>Provisiones para llevar: latas, galletas, agua, snacks.</p></li>
+            <li><h5>Embarque ferry <span class="badge">15:00–19:00</span></h5><p>Aline Sitoé Diatta. Salida 20:00, cabina para 2. Llegada a Ziguinchor por la mañana.</p></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">15<small>MIÉ JUL</small></div><div><div class="title">Llegada a Ziguinchor</div><div class="loc">Ziguinchor</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Llegada por la mañana en ferry. Día de ciudad a ritmo de Casamance: tres capas —portuguesa, francesa y diola— conviven en la arquitectura, los nombres de las calles y la comida. Conviene consultar la web de la Alianza Francesa-senegalesa por si hay eventos.</p>
+          <ul class="stops">
+            <li><h5>Marché Saint-Maurice (Boucotte) <span class="badge">antes del mediodía</span></h5>
+              <p>El mercado más grande de Ziguinchor. No es turístico: es donde compra la gente que vive aquí. Ir antes del mediodía, que es cuando está en su mejor momento. Lo llaman Boucotte por el barrio donde está, y se ha desbordado tanto que ya no tiene límites claros: el mercado son también las calles de alrededor. Es perceptiblemente más tranquilo que cualquier mercado de Dakar, sin presión, sin persecución al turista. Las telas de aquí no son las mismas que en el norte: Casamance tiene una tradición de batik propia, con patrones distintos. Si queréis comprar tela, aquí es donde tiene sentido hacerlo.</p></li>
+
+            <li><h5>Iglesia de San Antonio de Padua <span class="badge">1921</span></h5>
+              <p>Inaugurada en 1921, está en el barrio de l'Escale, a dos pasos del centro histórico. Lleva más de un siglo en pie y sigue celebrando misa todos los domingos con la iglesia llena. San Antonio de Padua es un santo portugués, franciscano del s. XIII nacido en Lisboa: que la iglesia principal lleve su nombre no es casualidad, es el rastro más visible de que esta ciudad la fundaron los portugueses, no los franceses.</p>
+              <p>Es patrimonio clasificado de la UNESCO, lo que en la práctica significa que está en un estado lamentable porque nadie puede tocarla sin permiso, y el permiso tarda años. Las vigas del techo llevan décadas cediendo: la burocracia patrimonial como forma de abandono. Lo que la hace especial no es la arquitectura sino lo que representa: una iglesia católica activa y llena en un país 96% musulmán, en una región donde el animismo diola convive con todo lo demás sin conflicto. En Casamance la mezcla religiosa no es teoría, es esto.</p></li>
+
+            <li><h5>Museo memorial del Joola <span class="badge">abierto 2024</span></h5>
+              <p>Está en el barrio de l'Escale, a orillas del río Casamance. Inaugurado en enero de 2024, lleva décadas siendo reclamado por las familias de las víctimas. Es nuevo, pero la historia que cuenta no lo es.</p>
+              <p>La noche del 26 de septiembre de 2002 el ferry Le Joola, que hacía exactamente la misma ruta que vosotros para llegar aquí, naufragó frente a las costas de Gambia durante una tormenta. Murieron 1.863 personas. Sobrevivieron 64, la mayoría rescatadas por pescadores locales al amanecer. Los servicios de rescate oficiales llegaron horas después, cuando ya no había nada que hacer. El barco tenía capacidad para 580 personas y esa noche llevaba más de 1.800, más del triple. No era una excepción: era la práctica habitual. Una investigación posterior concluyó que no cumplía las normas de navegabilidad y no debería haber estado operativo. Dos ministros dimitieron; el presidente admitió responsabilidad del Estado. La épave sigue en el fondo del mar.</p>
+              <p>Es el segundo mayor desastre marítimo civil de la historia, por detrás del MV Doña Paz (Filipinas, 1987). El Titanic mató a 1.500 personas; el Joola, a 1.863. Casi nadie fuera de Senegal lo sabe. El museo tiene una sección de objetos personales de los desaparecidos y testimonios de supervivientes. No es un museo fácil de visitar, pero es probablemente el más importante de Ziguinchor.</p></li>
+
+            <li><h5>Puerto fluvial al atardecer <span class="badge">cierre del día</span></h5>
+              <p>El cierre natural del día. El puerto de Ziguinchor no es turístico: es donde llegan y salen piraguas cargadas de mercancía, pescado y gente. Al atardecer la actividad se concentra y la luz sobre el río Casamance es la mejor del día. Justo aquí, a orillas del río en l'Escale, están los dos sitios más recomendados para tomar algo viendo el atardecer: <b>Le Perroquet</b> y <b>Kadiandoumagne</b>. Los dos son hoteles con terraza sobre el río, bar y restaurante. El Perroquet es más sencillo y económico; el Kadiandoumagne tiene piscina y jardín tropical, un escalón por encima en precio y comodidad. Ambos sirven cena, así que se puede alargar la tarde sin moverse.</p></li>
+
+            <li><h5>Restaurante Audace <span class="badge">cena local</span></h5>
+              <p>El mejor valorado de Ziguinchor para comida senegalesa de calidad sin arriesgar. Está en la ciudad, no junto al río. La opción si queréis salir de los hoteles y cenar en un sitio local de verdad. Hay que ir con tiempo porque la cocina es lenta: lo preparan en el momento y vale la pena esperar. Los platos estrella de Casamance que encontraréis aquí son el thiéboudienne (arroz con pescado, el plato nacional), el yassa (pollo o pescado marinado en limón y cebolla) y el mafé (carne en salsa de cacahuete). Los tres son seguros para el estómago si se comen en un sitio con cocina decente.</p></li>
+
+            <li><h5>Alianza Francesa de Ziguinchor <span class="badge">afziguinchor.org</span></h5>
+              <p>El edificio en sí ya vale la visita. Está diseñado por el arquitecto Patrick Dujarric inspirándose en la arquitectura de las casas de impluvium diola, las mismas que veréis en la zona de Oussouye. Es el único edificio de Ziguinchor que intenta hacer un puente entre la estética colonial y la tradición constructiva local. Dato que no estaba en el guión: en 2023, durante las protestas políticas que sacudieron Senegal, la Alianza Francesa de Ziguinchor fue destruida en los disturbios. Acaba de reabrir en instalaciones provisionales en abril de 2026, justo antes de que lleguéis: puede que la encontréis en plena reconstrucción.</p></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">16<small>JUE JUL</small></div><div><div class="title">Oussouye: el rey diola</div><div class="loc">Oussouye · noche allí</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Por la mañana, traslado a Oussouye (~40 km de Ziguinchor, ~1 h). Encuentro con el guía Pierre Lambal. Por la tarde, visita al rey-sacerdote diola. Noche en el Campement Emanaye.</p>
+          <ul class="stops">
+            <li><h5>Oussouye, capital espiritual diola <span class="badge">contexto</span></h5>
+              <p>Oussouye es la capital espiritual del pueblo diola, en plena Basse-Casamance, a unos 40-45 km de Ziguinchor. Es una ciudad de ritmo tranquilo, rodeada de bosques densos, fromagers (ceibas) enormes y manguiais. Funciona como carrefour hacia Mlomp, Elinkine, Carabane y Cap Skirring. La vida está marcada por la cultura diola y sus tradiciones animistas, aunque el catolicismo también está presente.</p></li>
+
+            <li><h5>La casa del rey (case à impluvium) <span class="badge">tarde</span></h5>
+              <p>Oussouye es uno de los últimos reinos animistas de este tipo en Senegal, con una realeza sagrada que existe desde el siglo XIV. El rey no es un jefe político: es sacerdote, intermediario entre los vivos y los ancestros, garante de la cohesión social de varios pueblos y guardián del bosque sagrado y de los fromagers que lo pueblan desde hace cinco siglos. Vive en una case à impluvium, una arquitectura diola de excepción: estructura circular con patio interior abierto al cielo, arcilla roja, techo de paja y columnas de madera. Una casa-cosmos. Entre sus obligaciones rituales está la de no poder abandonar el recinto sagrado: es, literalmente, un prisionero honorífico de su propia función. Según disponibilidad, se puede encontrar con él.</p></li>
+
+            <li><h5>Con Pierre Lambal <span class="badge">guía diola</span></h5>
+              <p>Contacto: +221 78 269 84 74. Organiza la visita al rey, la ruta en bici del día siguiente y los traslados. Guía diola local.</p>
+              <a class="note" href="tel:+221782698474">Llamar a Pierre →</a></li>
+          </ul>
+          <div class="todo"><b>Por detallar:</b> confirmar con el guía el horario del rey, qué se puede fotografiar y el protocolo de la visita.</div>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">17<small>VIE JUL</small></div><div><div class="title">Mlomp en bici + vuelta a Ziguinchor</div><div class="loc">Mlomp · Ziguinchor</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Día en bici con Pierre por la zona de Mlomp. Por la tarde-noche, vuelta a Ziguinchor y noche en Kër Adja. Al día siguiente, salida hacia Gambia.</p>
+          <ul class="stops">
+            <li><h5>El pueblo de Mlomp <span class="badge">~10 km de Oussouye</span></h5>
+              <p>A una decena de kilómetros al norte de Oussouye, Mlomp es célebre por su arquitectura única: impresionantes casas de dos pisos en banco (tierra), clasificadas monumento histórico, además de casas de impluvium. Es un pueblo animista donde las tradiciones diola rythman la vida de los habitantes, conocido también por sus ceremonias de danza y música. Alberga un pequeño museo dedicado a la cultura diola.</p></li>
+
+            <li><h5>Alrededores posibles <span class="badge">según ruta</span></h5>
+              <p>Desde Mlomp se puede seguir a la Pointe Saint-Georges, tras una caminata por sabana y arrozales hasta el borde del río Casamance: un lugar apacible reputado por el posible avistamiento de manatíes, según el día. También cerca está Elinkine, desde donde salen las piraguas a la isla de Carabane, antiguo primer comptoir colonial francés en Casamance.</p></li>
+          </ul>
+          <div class="todo"><b>Por detallar con Pierre:</b> ruta exacta en bici, si se incluye Pointe Saint-Georges / Elinkine, y la hora de vuelta a Ziguinchor. Ojo al cansancio: el 18 hay trayecto largo hasta Gambia.</div>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">18<small>SÁB JUL</small></div><div><div class="title">Ziguinchor → Gambia</div><div class="loc">Kololi</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Día de trayecto: de Casamance a Gambia cruzando la frontera. Gambia es literalmente una línea de 48 km de ancho y 470 de largo, completamente rodeada por Senegal salvo por donde se abre al Atlántico. Existe por una razón puramente colonial: los británicos querían el río.</p>
+          <ul class="stops">
+            <li><h5>Cruce de frontera <span class="badge">sept-place</span></h5>
+              <p>Sept-place hasta la frontera, cruce a pie y otro sept-place al otro lado hasta Kololi. Cambio de moneda (del franco CFA senegalés al dalasi gambiano) y de idioma administrativo (del francés al inglés). Sin reserva previa: se toma en el momento.</p></li>
+            <li><h5>Llegada a Kololi · Senegambia Strip <span class="badge">contexto</span></h5>
+              <p>El turismo de sol y playa de Gambia se concentra aquí, en Kololi y la Senegambia Strip: hoteles de resort, bares nocturnos y una escena que no tiene nada que ver con el país real. Es la zona de los "bumsters" (los buscavidas que rondan a los turistas), el síntoma más visible de la dependencia del turismo europeo de invierno. Verlo tiene su interés justamente por el contraste con todo lo demás del viaje.</p></li>
+            <li><h5>Check-in · Bamboo Village Resort</h5>
+              <p>Cuatro noches aquí (18–22 jul).</p></li>
+          </ul>
+          <div class="todo"><b>Por confirmar:</b> hora de check-in del resort para la noche del 18.</div>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">19<small>DOM JUL</small></div><div><div class="title">Banjul + Kololi / Senegambia</div><div class="loc">Gambia</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Día en la capital y su contraste con la zona turística. Banjul es probablemente la capital más pequeña y tranquila de África occidental.</p>
+          <ul class="stops">
+            <li><h5>Banjul <span class="badge">la capital</span></h5>
+              <p>Solo 35.000 habitantes. Una ciudad en deterioro lento pero con una arquitectura colonial de época krio de las que quedan pocas en la región: balcones de hierro forjado, fachadas con claraboyas, casas de dos plantas que mezclan influencia caribeña y africana, traída por familias liberadas de la esclavitud que llegaron de Sierra Leona en el siglo XIX.</p></li>
+            <li><h5>Arco 22 (Arch 22) <span class="badge">~1€</span></h5>
+              <p>El arco monumental a la entrada de Banjul, construido para conmemorar el golpe de estado de Jammeh en 1994. Subir a la cúspide cuesta alrededor de 1€ y da vistas sobre Banjul y el río.</p></li>
+            <li><h5>Senegambia Beach Hotel <span class="badge">el contraste</span></h5>
+              <p>Vale la pena tomar algo aquí precisamente para ver el contraste: la burbuja de resort de sol y playa frente al país real que veréis el resto del viaje.</p></li>
+            <li><h5>Opcional · Kunta Kinteh Island + Juffureh <span class="badge">excursión</span></h5>
+              <p>Excursión en piragua o coche (~45 min) al pueblo de Juffureh, al norte, de donde la serie <em>Roots</em> de Alex Haley (1977) situó a Kunta Kinte, capturado en 1767. La serie la vieron más de 100 millones de personas y convirtió a Gambia en destino de peregrinación para afroamericanos buscando sus raíces. Allí sigue el griot de la familia Kouyaté recitando la genealogía a los visitantes. Enfrente, en medio del río, la antigua fortaleza británica de James Island (hoy Kunta Kinteh Island), uno de los últimos puntos de tierra africana que vieron muchos esclavos: entre 3 y 5 millones de personas pasaron por el río Gambia camino del Atlántico.</p></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">20<small>LUN JUL</small></div><div><div class="title">Serrekunda + Kachikally + Lamin Lodge</div><div class="loc">Gambia</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Del Gambia turístico al Gambia real, y luego a los manglares.</p>
+          <ul class="stops">
+            <li><h5>Serrekunda <span class="badge">la ciudad real</span></h5>
+              <p>No es la capital, pero concentra más del doble de población que Banjul. Caótica, viva, ruidosa, con un mercado que se ha comido el barrio entero. Es donde ocurre Gambia de verdad. El contraste con la tranquilidad de Banjul es total.</p></li>
+            <li><h5>Kachikally Crocodile Pool <span class="badge">Bakau</span></h5>
+              <p>Una charca sagrada en Bakau con cocodrilos, ligada a rituales de fertilidad para las familias locales. Se puede pasear alrededor y, con los ejemplares dóciles y acostumbrados, incluso acercarse. Un sitio a medio camino entre lo espiritual y lo turístico, muy del carácter mezclado del país.</p></li>
+            <li><h5>Lamin Lodge <span class="badge">manglares</span></h5>
+              <p>Una estructura de madera destartalada sobre el estuario, entre los manglares cerca de Lamin. Punto clásico para tomar algo con vistas al agua, ver pescadores y, si apetece, salir en piragua por los canales. Buena zona de observación de aves del Tanbi Wetland Complex.</p></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">21<small>MAR JUL</small></div><div><div class="title">Tanji al amanecer + relax</div><div class="loc">Gambia</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Amanecer pesquero y día de descanso para cerrar Gambia antes de volver a Dakar.</p>
+          <ul class="stops">
+            <li><h5>Tanji al amanecer <span class="badge">pueblo pesquero</span></h5>
+              <p>Uno de los pueblos pesqueros más activos de la costa: al amanecer, las piraguas de colores vuelven cargadas, se subasta el pescado en la orilla y las mujeres lo ahúman y procesan en la playa. La misma escena que habréis visto en Yoff y en Ziguinchor, aquí en versión gambiana. Mejor muy temprano.</p></li>
+            <li><h5>Ostras de manglar y estuario <span class="badge">Tanbi</span></h5>
+              <p>Las ostras de los manglares del estuario son un alimento básico de las comunidades pesqueras: las mujeres las recolectan a mano con la marea baja y las ahúman en las orillas, con un proceso que no ha cambiado en siglos. Los manglares del Tanbi, cerca de Banjul, son el ecosistema que sostiene buena parte de la vida del país.</p></li>
+            <li><h5>Relax <span class="badge">tarde</span></h5>
+              <p>Tarde libre en Kololi antes del trayecto de vuelta a Dakar del día 22.</p></li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">22<small>MIÉ JUL</small></div><div><div class="title">Gambia → Dakar</div><div class="loc">Trayecto</div></div><div class="chev">+</div></summary>
+        <div class="detail"><p class="lead">Día de trayecto de vuelta a Dakar.</p><div class="todo"><b>Por detallar:</b> ruta y alojamiento de la noche del 22 en Dakar.</div></div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">23<small>JUE JUL</small></div><div><div class="title">Dakar → Saint-Louis + ciudad</div><div class="loc">Saint-Louis</div></div><div class="chev">+</div></summary>
+        <div class="detail"><p class="lead">Bus Dem Dikk a Saint-Louis y primera toma de contacto con la ciudad.</p><div class="todo"><b>Por detallar.</b></div></div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">24<small>VIE JUL</small></div><div><div class="title">Saint-Louis</div><div class="loc">Saint-Louis</div></div><div class="chev">+</div></summary>
+        <div class="detail"><p class="lead">Día completo en Saint-Louis.</p><div class="todo"><b>Por detallar.</b></div></div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">25<small>SÁB JUL</small></div><div><div class="title">Saint-Louis → Dakar + pendiente</div><div class="loc">Dakar</div></div><div class="chev">+</div></summary>
+        <div class="detail"><p class="lead">Vuelta a Dakar en Dem Dikk y algo que haya quedado pendiente.</p><div class="todo"><b>Por detallar:</b> alojamiento del 25 al 27.</div></div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">26<small>DOM JUL</small></div><div><div class="title">Ngor / Yoff</div><div class="loc">Dakar</div></div><div class="chev">+</div></summary>
+        <div class="detail"><p class="lead">Último día con calma en las aldeas lebou de la costa.</p><div class="todo"><b>Por detallar.</b></div></div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">27<small>LUN JUL</small></div><div><div class="title">Mañana tranquila + aeropuerto</div><div class="loc">Dakar → DSS</div></div><div class="chev">+</div></summary>
+        <div class="detail"><p class="lead">Mañana relajada y traslado al aeropuerto. Vuelo Dakar → Madrid a las 19:45, con llegada a Madrid el 28 a las 02:10 (de madrugada).</p></div>
+      </details>
+
+      <details class="day">
+        <summary><div class="n">28<small>MAR JUL</small></div><div><div class="title">Llegada a Madrid y separación</div><div class="loc">Madrid → casa</div></div><div class="chev">+</div></summary>
+        <div class="detail">
+          <p class="lead">Aterrizaje en Madrid a las 02:10. Desde ahí, cada una sigue su camino.</p>
+          <ul class="stops">
+            <li><h5>Naroa · vuelo a Alicante <span class="badge">07:55 · Iberia</span></h5>
+              <p>Vuelo Madrid → Alicante, 07:55–09:10, directo. Confirmado.</p></li>
+            <li><h5>Laren · bus desde Madrid <span class="badge">por confirmar</span></h5>
+              <p>De madrugada, en bus. Billete todavía sin reservar: falta compañía, hora y destino.</p></li>
+          </ul>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<div class="batik"></div>
+
+<!-- ============ GASTRONOMÍA ============ -->
+<section id="gastronomia" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Gastronomía</h2></div>
+    <p class="sec-sub">Lo que vais a comer y beber. Casi todo gira en torno al arroz, el pescado y el cacahuete, con las largas sobremesas de té como ritual. En Casamance se suman las ostras de manglar, el anacardo y el vino de palma.</p>
+
+    <div class="dishes">
+      <div class="dish feature">
+        <div class="kind">Plato nacional · Patrimonio UNESCO</div>
+        <h4>Thiéboudienne <span class="orig">ceebu jën — «arroz con pescado» en wolof</span></h4>
+        <p>El plato por excelencia de Senegal: arroz roto cocido con pescado y verduras de temporada (col, cebolla, zanahoria, yuca), tomate, pescado seco y a veces marisco. Se come tradicionalmente en un gran cuenco compartido, al mediodía, con la mano. Se atribuye a Penda Mbaye, una cocinera del siglo XIX de Saint-Louis: nació cuando los colonos importaban arroz para sustituir los cultivos locales y las comunidades se adaptaron inventando una receta a base de arroz y pescado. En 2021 la UNESCO lo inscribió como Patrimonio Cultural Inmaterial de la Humanidad. Tiene primos en toda la región: el jollof rice en Nigeria, el benechin en Gambia, el riz au gras en Mali. Es, más que un plato, una afirmación de identidad nacional servida en un cuenco.</p>
+      </div>
+
+      <div class="dish">
+        <div class="kind">Plato principal</div>
+        <h4>Yassa <span class="orig">poulet ou poisson yassa</span></h4>
+        <p>Pollo o pescado marinado en zumo de limón y muchísima cebolla pochada, con mostaza y ajo. Ácido, intenso y reconfortante, servido con arroz blanco. De los platos más seguros y más queridos de la cocina senegalesa; el yassa poulet es un clásico también en Casamance.</p>
+      </div>
+
+      <div class="dish">
+        <div class="kind">Plato principal</div>
+        <h4>Mafé <span class="orig">salsa de cacahuete</span></h4>
+        <p>Carne (o pescado) guisada en una salsa espesa de cacahuete y tomate, servida sobre arroz. Cremoso, contundente y ligeramente dulzón. Es uno de los pilares de la cocina de África occidental y uno de los tres platos "seguros" que encontraréis en cualquier sitio con cocina decente.</p>
+      </div>
+
+      <div class="dish">
+        <div class="kind">Bebida · sobremesa</div>
+        <h4>Bissap <span class="orig">jus de bissap — flor de hibisco</span></h4>
+        <p>La bebida típica por excelencia: infusión fría de hojas secas de hibisco, de un rojo oscuro intenso, refrescante y aromatizada con hierbabuena, menta o hierba de limón. Junto al té attaya, es lo que acompaña las largas sobremesas senegalesas.</p>
+      </div>
+
+      <div class="dish">
+        <div class="kind">Ritual · té</div>
+        <h4>Attaya <span class="orig">el té de tres vasos</span></h4>
+        <p>Té verde fuerte con menta y mucha azúcar, preparado tres veces en el mismo vaso, cada vez más dulce, en un proceso que dura unos 45 minutos. No es un acto social accesorio: tomar el té juntos <em>es</em> la reunión. Rechazarlo es una descortesía. Vais a verlo prepararse en cada esquina de la Medina y en cualquier parada del camino.</p>
+      </div>
+
+      <div class="dish">
+        <div class="kind">Producto · Casamance</div>
+        <h4>Anacardo <span class="orig">nuez de cajú</span></h4>
+        <p>Casamance —y en concreto la región de Ziguinchor— es la mayor zona productora de anacardo de Senegal, cuyo cajú crudo está entre los de más calidad del mundo. Curiosamente, el árbol lo introdujo la administración colonial en los años 50, no para comercio sino como cortafuegos para proteger el gran bosque de Casamance. Hoy mueve la economía local, con cooperativas de comercio justo y ecológico en la zona. Buen souvenir comestible del sur.</p>
+      </div>
+
+      <div class="dish">
+        <div class="kind">Especialidad · Casamance</div>
+        <h4>Ostras de manglar <span class="orig">huîtres de mangrove</span></h4>
+        <p>Ostras pequeñas que crecen agarradas a las raíces de los manglares del río Casamance, recogidas sobre todo por mujeres. Una especialidad muy local del sur, difícil de encontrar en el norte del país. Se toman a la brasa o en salsa.</p>
+      </div>
+
+      <div class="dish">
+        <div class="kind">Bebida · Casamance</div>
+        <h4>Vino de palma <span class="orig">vin de palme</span></h4>
+        <p>Savia de palmera fermentada, ligera y ácida, con un puntito dulce cuando es fresca y más alcohólica según pasan las horas. Es una bebida tradicional del mundo diola, muy ligada a la vida rural y a las ceremonias de Casamance.</p>
+      </div>
+
+      <div class="dish">
+        <div class="kind">Básico · a cualquier hora</div>
+        <h4>Pescado a la brasa <span class="orig">poisson grillé</span></h4>
+        <p>Pescado fresco del día a la parrilla, normalmente con arroz, cebolla y un toque de limón. La opción más sencilla y fiable en cualquier playa o puerto, del Dakar lebou a las orillas del río en Ziguinchor.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:24px;padding:22px;border:1px dashed var(--saffron);border-radius:12px;background:rgba(227,155,46,.1)">
+      <p style="margin:0;font-size:15.5px;color:var(--muted)"><b style="font-family:'Space Grotesk';color:var(--ink)">Nota de estómago:</b> el thiéboudienne, el yassa y el mafé son seguros si se comen en un sitio con cocina decente (como Audace en Ziguinchor). Con las ostras de manglar y el marisco, criterio según el sitio.</p>
+    </div>
+  </div>
+</section>
+
+<div class="batik"></div>
+
+<!-- ============ CONTEXTO ============ -->
+<section id="contexto">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Antes de ir</h2></div>
+    <p class="sec-sub">Contexto histórico y cultural para entender lo que vais a ver. Lectura larga, opcional, para el vuelo.</p>
+
+    <details class="guide essay">
+      <summary><span class="pin">Contexto</span><span class="g-t">Senegal</span><span class="chev">+</span></summary>
+      <div class="g-body">
+        <h4>Imperios que Europa ni conocía</h4>
+        <p class="drop">El territorio que hoy es Senegal estuvo bajo la órbita de varios imperios sucesivos que controlaban las rutas de oro y sal que cruzaban el Sáhara: Ghana, Mali, Songhai. No eran formaciones primitivas: el Imperio de Mali en su apogeo era probablemente el estado más rico del mundo. Su rey más famoso, Mansa Musa, hizo una peregrinación a La Meca en 1324 con una comitiva de 60.000 personas y tal cantidad de oro que hundió el precio del metal en todo el Mediterráneo durante una década. Literalmente provocó inflación al pasar.</p>
+        <p>Lo más relevante para entender Senegal hoy es el Imperio Wolof, que surge en el siglo XIV. Los wolof son hoy el grupo étnico mayoritario del país, y su lengua, su sistema de valores y su estructura social vienen de esos reinos. Cuando oigáis hablar de castas, de griots, de la jerarquía social en Senegal, todo eso viene de aquí.</p>
+        <p>Las castas wolof siguen teniendo peso social hoy, especialmente en matrimonios. Hay castas de nobles, de artesanos, de griots (los narradores orales, guardianes de la memoria histórica) y de origen servil. No determina tu vida moderna, pero sigue presente. Los griots en particular son figuras clave en bodas, ceremonias y eventos políticos: son la memoria viva de las familias.</p>
+
+        <h4>Llegan los europeos y empieza lo peor</h4>
+        <p>En 1444 los portugueses alcanzan la costa senegalesa. Lo primero que hacen es comerciar. Lo segundo, capturar personas. Ese mismo año se celebra en Lisboa la primera subasta pública de esclavos africanos en suelo europeo: unas 235 personas traídas de esta costa. Es el arranque del comercio transatlántico de esclavos, que durará cuatro siglos y del que Senegal fue uno de los epicentros.</p>
+        <p>Tras los portugueses llegan holandeses, ingleses y franceses, compitiendo por el control de la costa. Cada uno instala sus fuertes, sus factorías, sus puntos de paso. La costa senegalesa se convierte en una de las más disputadas de África occidental. Se estima que entre 10 y 12 millones de personas fueron transportadas vivas a través del Atlántico durante los cuatro siglos de trata. Muchos millones más murieron en la captura, el transporte interior o la travesía. Senegal fue uno de los principales puntos de embarque de toda la costa occidental africana.</p>
+
+        <h4>Francia se queda con todo, pero no sin pelea</h4>
+        <p>Francia se impone progresivamente sobre las demás potencias y va construyendo su presencia desde la costa hacia el interior. Pero la conquista del territorio no fue un paseo: hubo resistencia armada sostenida durante décadas.</p>
+        <p>El líder más importante fue El Hadj Oumar Tall, un líder religioso y militar que creó un imperio propio en el interior y frenó a Francia durante años. Después de él, Lat Dior, rey del reino de Cayor, resistió hasta 1886 oponiéndose a que los franceses construyeran el ferrocarril que atravesaría su territorio, porque entendió perfectamente que el ferrocarril era el instrumento de control definitivo. Murió en batalla intentando pararlo. Hoy es el héroe nacional más popular de Senegal: su imagen está en murales, nombres de calles y autobuses por todo el país.</p>
+        <p>En 1885, en la Conferencia de Berlín, las potencias europeas se reparten África sobre un mapa sin que ningún africano esté en la sala. Francia se queda con un bloque enorme que incluye el actual Senegal y varios países más, al que llaman África Occidental Francesa. Dakar, entonces apenas un pueblo pesquero en una península, se convierte en la capital de todo ese bloque.</p>
+        <p class="fact">El 44% de las fronteras africanas actuales son líneas rectas. En geografía humana eso es una anomalía total: las fronteras naturales siguen ríos, montañas, valles. Las líneas rectas son fronteras dibujadas por alguien que no conocía el terreno ni le importaba lo que había encima. Separaron etnias, familias y rutas comerciales que llevaban siglos funcionando.</p>
+
+        <h4>El experimento de ser casi francés</h4>
+        <p>Francia aplicó en Senegal una política colonial particular: cuatro ciudades costeras (Saint-Louis, Gorée, Rufisque y Dakar) fueron declaradas municipios de pleno derecho cuyos habitantes podían votar en las elecciones francesas y tenían ciudadanía. El resto del territorio era colonia pura: los habitantes pagaban impuestos especiales y podían ser obligados a trabajar en obras públicas, lo que en la práctica era esclavitud con otro nombre, abolida formalmente solo en 1946.</p>
+        <p>Esto creó una élite urbana senegalesa francófona y occidentalizada, y una mayoría rural bajo un régimen completamente distinto. Las tensiones entre esos dos Senegales no desaparecieron con la independencia.</p>
+        <p class="fact">Durante las dos guerras mundiales Francia reclutó forzosamente a más de 600.000 soldados africanos para combatir en Europa. Muchos senegaleses murieron en las trincheras de la Primera Guerra Mundial luchando por un país que no les reconocía como iguales. Cuando volvieron a casa, seguían siendo súbditos coloniales.</p>
+
+        <h4>El poeta que fundó un país</h4>
+        <p>Senegal se independiza el 4 de abril de 1960. Su primer presidente es Léopold Sédar Senghor, y es alguien que no encaja en ningún molde: católico en un país mayoritariamente musulmán, poeta publicado en París antes de ser político, miembro de la Academia Francesa, y al mismo tiempo el teórico de la Négritude, un movimiento intelectual que reivindica la cultura africana como algo con valor propio, no como un estadio inferior a la civilización europea.</p>
+        <p>Gobernó hasta 1980 y luego hizo algo estadísticamente rarísimo en África: entregó el poder voluntariamente, sin golpe, sin crisis, sin sangre. Se retiró a escribir. Senegal lleva desde 1960 sin un solo golpe de estado, lo que lo convierte en una excepción notable en toda África occidental.</p>
+        <p class="fact">La frase más famosa y más discutida de Senghor: «l'émotion est nègre, la raison est hellène» (la emoción es negra, la razón es griega). Sonaba a orgullo de la identidad africana, pero intelectuales como Frantz Fanon le respondieron que seguía siendo una trampa: aceptar que los africanos son emocionales y los europeos racionales es jugar con las reglas del colonizador. El debate sobre si Senghor fue un héroe o un colaboracionista sofisticado sigue sin cerrarse.</p>
+
+        <h4>Lo que vais a respirar en la calle</h4>
+        <p>La sociedad senegalesa está organizada en gran parte alrededor del Islam sufí, que es un Islam muy diferente al que aparece en las noticias. No es rigorista ni político: es espiritual, musical, centrado en la devoción a líderes llamados marabouts y en grandes cofradías como la Mouride y la Tijaniyya. Estas cofradías tienen un poder social y económico enorme, mayor en muchos aspectos que el del Estado. Conviven sin fricción visible con minorías católicas, animistas y tradiciones mezcladas.</p>
+        <p>El concepto central de la cultura wolof es la teranga: la hospitalidad. No es un eslogan turístico. Es una ética social real: la idea de que un extraño tiene derecho a comer y a ser recibido. La vais a notar desde el primer día.</p>
+        <p>En política, Senegal vive un momento de ruptura. En 2024, Bassirou Diomaye Faye ganó las elecciones presidenciales con 44 años, habiendo salido de prisión diez días antes de votar. Llegó prometiendo romper con la influencia económica francesa: revisar contratos de explotación de recursos, cuestionar el franco CFA (la moneda heredada del colonialismo que Francia todavía controla en parte) y reorientar la política exterior. Ese debate —cuándo y cómo Senegal termina de descolonizarse económicamente— es el debate del país que vais a visitar.</p>
+        <p class="fact">El franco CFA es la moneda de 14 países africanos excolonias francesas. Está garantizado por el Tesoro francés, lo que en teoría da estabilidad, pero a cambio Francia tiene representación en el banco central que lo gestiona y los países deben depositar parte de sus reservas en París. Para muchos economistas y políticos africanos es el último instrumento del colonialismo. Para otros es un seguro de estabilidad monetaria en regiones con instituciones frágiles. El debate es real y no tiene respuesta fácil.</p>
+
+        <h4>Otros datos curiosos sobre Senegal</h4>
+        <ul class="facts">
+          <li>El 96% de la población es musulmana, pero Senegal nunca ha tenido un conflicto religioso serio. El primer presidente era católico. Nadie lo consideró un problema.</li>
+          <li>La lucha tradicional senegalesa, el laamb, es el deporte más popular del país, por encima del fútbol. Los luchadores son celebridades nacionales con sponsors, managers y rituales espirituales antes de cada combate. Un luchador famoso gana más que cualquier futbolista senegalés.</li>
+          <li>Senegal tiene uno de los movimientos de mujeres más organizados de África. Las bajenu gox son redes de mujeres líderes de barrio que gestionan salud, educación y conflictos vecinales. Funcionan donde el Estado no llega.</li>
+          <li>El té senegalés, el attaya, se prepara tres veces en el mismo vaso, cada vez más dulce. Rechazarlo es una descortesía. El proceso dura 45 minutos. Tomar el té juntos no es un acto social accesorio: es la reunión.</li>
+          <li>Dakar acogió el final del Rally Dakar durante décadas, hasta que los problemas de seguridad en el Sahel lo trasladaron a Sudamérica en 2009. El rally sigue llamándose Dakar aunque ya no pase por Dakar ni por África.</li>
+          <li>El 88% de los senegaleses dice sentirse orgulloso de ser senegalés, según encuestas del Afrobarómetro. Es uno de los índices de identidad nacional más altos del continente, en un país que no existía como tal hace 70 años.</li>
+          <li>La lengua oficial es el francés, pero casi nadie la usa en la calle. El wolof es la lengua real del país: lo habla o entiende el 90% de la población aunque solo el 40% sea étnicamente wolof. Es una lengua que se comió a las demás por puro peso social, no por imposición.</li>
+          <li>Senegal es uno de los mayores productores mundiales de fosfato, un mineral clave para fabricar fertilizantes. Media agricultura mundial depende indirectamente de él. Poca gente en Senegal lo sabe, y menos aún ve beneficio de ello.</li>
+          <li>En 2023 llegaron a Canarias casi 40.000 personas por la ruta atlántica. Ese mismo año murieron intentándolo más de 6.000, según Caminando Fronteras. Es la ruta migratoria más letal del mundo, por encima del Mediterráneo, y sale en gran parte de las costas de Senegal en las mismas piraguas de colores que vais a ver pescar al amanecer.</li>
+          <li>Los senegaleses que logran llegar envían dinero a casa. Las remesas representan más del 10% del PIB del país. Senegal necesita económicamente que sus jóvenes se vayan, y sus jóvenes lo saben.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="guide essay">
+      <summary><span class="pin">Contexto</span><span class="g-t">Dakar</span><span class="chev">+</span></summary>
+      <div class="g-body">
+        <p class="drop">Una península en el extremo occidental de África. Hay que hacer bastante zoom al mapa para encontrarla: una lengua de tierra que se adentra en el Atlántico, el punto más occidental del continente africano. Ahí está Dakar. No es una ciudad con historia antigua ni con siglos de civilización encima. Es una invención colonial reciente que se convirtió en una de las ciudades más importantes del continente casi por accidente.</p>
+
+        <h4>Un territorio de pescadores antes que una ciudad</h4>
+        <p>Antes de los europeos, la península del Cap-Vert era territorio lebou, un subgrupo wolof de pescadores que llevaban siglos asentados en esa punta de tierra. No había ninguna ciudad, ningún reino importante, ninguna ruta comercial relevante. Los lebou tenían sus aldeas, sus tradiciones propias y una relación con el mar que sigue siendo visible hoy en los barrios de Yoff, Ngor y Ouakam, aldeas lebou que la ciudad moderna ha ido engullendo pero que mantienen su identidad y sus estructuras comunitarias. Cuando paséis por Ngor o Yoff estaréis en territorios habitados por la misma comunidad desde antes de que existiera Senegal, Francia, o cualquier otra cosa que reconozcamos en el mapa actual.</p>
+        <p>Los portugueses llegaron a mediados del siglo XV y dieron el nombre de Cabo Verde a la península. Pero como luego harían los franceses, quedaron más interesados en la isla de Gorée, a tres kilómetros de la costa, precisamente porque era una isla: fácil de defender, imposible de atacar por sorpresa desde tierra. La península siguió siendo territorio lebou durante siglos más.</p>
+
+        <h4>Gorée: la isla que lo vio todo</h4>
+        <p>Gorée se convirtió durante los siglos siguientes en uno de los puntos de tránsito más importantes del comercio de esclavos en toda la costa occidental africana. Pasó por manos portuguesas, holandesas, británicas y francesas, cada una dejando una capa encima de la anterior. Lo que veis hoy en Gorée, esa arquitectura de colores pastel con balcones de madera, es principalmente herencia francesa del siglo XVIII pero con fundamentos de todo lo anterior.</p>
+
+        <h4>El ferrocarril lo cambia todo</h4>
+        <p>En 1857, en parte por la superpoblación de Gorée, los franceses fundaron Dakar en la península. Durante décadas siguió siendo un pueblo menor, por detrás de Saint-Louis, de Gorée y de Rufisque en importancia. Lo que lo cambió todo fue el ferrocarril: en 1885 se terminó la línea Dakar-Saint-Louis, la primera de África occidental. De repente Dakar tenía el mejor puerto natural de la región y conexión terrestre con el interior.</p>
+        <p>El salto definitivo vino en 1902, cuando Francia decidió trasladar la capital de toda el África Occidental Francesa de Saint-Louis a Dakar. No fue una decisión sentimental: fue logística. Dakar tenía mejor puerto, mejor posición estratégica en el Atlántico y más espacio para crecer. De un día para otro una ciudad menor se convirtió en la capital de un imperio colonial que cubría ocho países actuales y millones de kilómetros cuadrados. Todo el aparato administrativo, militar y comercial de Francia en África occidental se concentró aquí. Eso explica la arquitectura que vais a ver en el Plateau: edificios diseñados para impresionar, para proyectar poder, construidos con la escala de una capital imperial.</p>
+
+        <h4>Dakar en la Segunda Guerra Mundial</h4>
+        <p>Cuando Francia cayó ante Alemania en 1940, el gobierno colonial de Dakar se alineó con el régimen de Vichy, el gobierno colaboracionista francés. En septiembre de ese año Churchill y De Gaulle intentaron tomar Dakar por la fuerza con una flota combinada anglofrancesa, convencidos de que la población los recibiría como liberadores. Se equivocaron: las defensas coloniales resistieron durante tres días y los aliados tuvieron que retirarse. Una ciudad africana defendiendo a la Francia nazi frente a la Francia libre. Es uno de los episodios más olvidados de la guerra y uno de los más reveladores sobre las contradicciones del colonialismo.</p>
+
+        <h4>La independencia y la Federación de Mali</h4>
+        <p>En 1958 De Gaulle reorganizó el imperio colonial francés ofreciendo a los territorios africanos un referéndum: autonomía interna dentro de la comunidad francesa, o independencia total perdiendo toda ayuda. Guinea-Conakry fue el único territorio que votó por la independencia inmediata. De Gaulle se lo tomó como una afrenta personal y retiró a todos los funcionarios franceses en semanas, llevándose hasta los archivos y arrancando los teléfonos de las paredes. Una lección para los demás.</p>
+        <p>Dentro de ese marco, algunos líderes africanos intentaron algo más ambicioso: crear una federación de estados que tuviera más peso negociador frente a Francia. El proyecto original era enorme. Cuando llegó el momento, el miedo a perder poder local hizo que todos se echaran atrás menos dos: Senegal y el Sudán Francés, el actual Mali. Así nació en 1959 la Federación de Mali, con Dakar como capital.</p>
+        <p>Duró exactamente un año. Las tensiones entre las élites senegalesas y sudanesas eran demasiado profundas: diferencias étnicas, religiosas y sobre todo disputas por el control del poder. En agosto de 1960 Senegal se separó unilateralmente durante una crisis política nocturna que incluyó arrestos y trenes bloqueados en la frontera. El Sudán Francés se quedó con el nombre de Mali por razones de orgullo histórico, en referencia al Imperio medieval. Senegal se quedó con Dakar y con la infraestructura colonial más desarrollada de toda África occidental francesa. Es un episodio que ilustra perfectamente por qué la unidad africana poscolonial fracasó tan rápido: no por falta de visión sino porque las élites locales tenían más que perder uniéndose que separándose.</p>
+
+        <h4>La ciudad que vais a ver</h4>
+        <p>Dakar es una ciudad de contrastes brutales y convivencia sorprendente. El Plateau con sus edificios coloniales en uso, los ministerios, los bancos, la catedral. La Medina justo al lado, construida en 1914 cuando los franceses segregaron a la población africana fuera del centro europeo tras una epidemia de peste, hoy un barrio denso y vivo donde ocurre la ciudad real. Los barrios lebou de la corniche norte, que llevan ahí desde antes que todo lo demás. Sandaga y los mercados, que son el corazón comercial wolof de la ciudad.</p>
+        <p>El Monumento al Renacimiento Africano concentra todas las contradicciones de Dakar en un solo objeto. Lo mandó construir el presidente Wade en 2010 para celebrar los 50 años de independencia. Mide 49 metros, es la estatua más grande de África, y la construyeron empresas norcoreanas especializadas en monumentos de propaganda socialista, porque son las únicas que dominan ese tipo de gigantismo en bronce. Los líderes religiosos protestaron porque la figura femenina enseñaba demasiado. Los ciudadanos protestaron porque costó 27 millones de dólares en un país con hospitales sin medicamentos. Wade respondió que como autor intelectual le correspondía el 35% de los derechos de imagen. Es un objeto perfecto para entender la política africana poscolonial: ambición genuina, ejecución problemática, dinero público mal gastado, y aun así desde lo alto tiene las mejores vistas de la ciudad.</p>
+        <p class="fact">Un dato que conecta directamente con lo que vais a ver en las playas: las mismas piraguas de madera pintada que vais a ver salir al amanecer cargadas de pescadores son las mismas que salen de noche cargadas de jóvenes que pagan sus ahorros de años por una travesía de varios días en el Atlántico hacia Canarias. En 2023 murieron más de 6.000 personas intentándolo. Cuando un pescador en Yoff o Kayar os hable, hay una probabilidad real de que conozca a alguien que lo intentó. No es un tema lejano. Es el fondo sobre el que ocurre todo lo demás.</p>
+      </div>
+    </details>
+
+    <details class="guide essay">
+      <summary><span class="pin">Contexto</span><span class="g-t">Casamance</span><span class="chev">+</span></summary>
+      <div class="g-body">
+        <p class="drop">Ziguinchor es la capital de Casamance, pero antes de hablar de la ciudad hay que entender la región. Casamance no es el sur de Senegal. Es otro mundo que comparte frontera con Senegal pero que nunca fue, en sentido estricto, parte de él.</p>
+
+        <h4>Un territorio separado por accidente</h4>
+        <p>Casamance está separada del resto de Senegal por Gambia, ese país alargado y absurdo que los británicos se quedaron en la Conferencia de Berlín. Para ir de Dakar a Ziguinchor por tierra hay que cruzar Gambia o dar un rodeo enorme. Eso no es un detalle logístico: durante siglos significó que Casamance se desarrolló con muy poco contacto con el norte, con sus propias dinámicas, sus propias lenguas y su propia forma de organizarse.</p>
+        <p>El río Casamance atraviesa la región de este a oeste y desemboca en el Atlántico cerca de Ziguinchor. Toda la vida de la región gira en torno a ese río: la pesca, el transporte, el comercio, los manglares que lo bordean. Es un ecosistema completamente distinto al norte árido y saheliano de Senegal. Aquí llueve. Hay vegetación densa, arrozales, bosques. El sur verde frente al norte seco.</p>
+
+        <h4>El pueblo que nunca tuvo rey</h4>
+        <p>El grupo étnico mayoritario de Casamance es el diola, y para entenderlos hay que olvidar todo lo que se sabe sobre organización política africana. Mientras los wolof del norte construían reinos con jerarquías claras, castas y poder centralizado, los diola desarrollaron una estructura radicalmente horizontal: sin rey, sin nobleza hereditaria, sin jefe que hablara por todos.</p>
+        <p>Las decisiones se tomaban por consenso en cada aldea. No había una figura que pudiera rendir el territorio al enemigo porque no había una figura con ese poder. Cuando llegaron los portugueses, luego los franceses, se encontraron con que no había nadie con quien negociar la rendición. Para someter a los diola había que someter aldea por aldea, una por una. Eso los hizo extraordinariamente difíciles de colonizar. Los franceses no lograron un control efectivo de Casamance hasta bien entrado el siglo XX, décadas después de haber sometido el resto del territorio senegalés.</p>
+        <p class="fact">La lengua diola no es una: es una familia de dialectos que varían tanto de aldea en aldea que a veces los propios diola de pueblos distintos no se entienden entre sí. Es el reflejo lingüístico de esa estructura descentralizada: nunca hubo una capital, nunca hubo una lengua estándar impuesta desde arriba.</p>
+
+        <h4>Animismo, catolicismo y el bosque sagrado</h4>
+        <p>Los diola son mayoritariamente animistas, aunque con capas de catolicismo y, en menor medida, de islam. El animismo diola no es una religión organizada con clero ni dogma: es una relación con el mundo natural y con los antepasados que impregna cada aspecto de la vida cotidiana. Los bosques sagrados, los rituales de iniciación, los objetos con poder espiritual: todo eso sigue siendo parte de la vida real, no de un pasado folclórico.</p>
+        <p>La figura espiritual y política central de los diola es el rey sagrado, que existe en algunos pueblos como Oussouye. No es un rey en el sentido político: no manda ejércitos ni dicta leyes. Es un intermediario entre el mundo de los vivos y el de los ancestros, con obligaciones rituales muy estrictas. Entre ellas, no puede abandonar el recinto sagrado donde vive. Literalmente no puede salir. Es un prisionero honorífico de su propia función.</p>
+        <p class="fact">Los ritos de iniciación diola son uno de los elementos culturales más protegidos y menos documentados de África occidental. Se celebran cada generación, duran semanas, y lo que ocurre dentro está estrictamente prohibido contarlo fuera. Los antropólogos llevan décadas intentando describirlos con precisión y no han podido. Los propios iniciados no hablan. Es uno de los secretos mejor guardados del continente.</p>
+
+        <h4>Casamance nunca fue realmente parte de Senegal</h4>
+        <p>Este es el dato que explica todo lo que vino después. Durante la época colonial, Francia administró Casamance como una colonia separada, distinta del resto del Senegal francés. Tenía su propia administración, sus propios circuitos comerciales, su propia dinámica. Cuando en 1960 llegó la independencia, Casamance fue integrada en el nuevo estado de Senegal por decisión administrativa francesa, no por ningún proceso de consulta o voluntad popular.</p>
+        <p>Los diola pasaron de ser una colonia francesa a ser una minoría en un estado dominado por los wolof del norte, con una capital lejana, una lengua oficial que no era la suya y unas élites políticas que no los representaban. La sensación de haber sido entregados sin ser preguntados nunca desapareció del todo.</p>
+        <p class="fact">El arroz es para los diola lo que el pan para los europeos, pero más: es sagrado. Hay variedades de arroz diola que llevan cultivándose en los mismos campos durante siglos. El cultivo del arroz en los arrozales inundados de Casamance es uno de los sistemas agrícolas más sofisticados y sostenibles de África occidental, desarrollado sin influencia exterior. Cuando los colonizadores llegaron e intentaron introducir cultivos de exportación, los diola se resistieron porque tocar el arroz era tocar algo más que la economía.</p>
+
+        <h4>Treinta años de independentismo silencioso</h4>
+        <p>En 1982 nació el MFDC, el Movimiento de Fuerzas Democráticas de Casamance, con un argumento simple: Casamance nunca fue parte de Senegal históricamente, y tiene derecho a la independencia. Lo que siguió fueron cuatro décadas de conflicto de baja intensidad: emboscadas en carreteras, minas antipersona en zonas rurales, desplazamiento de población, acuerdos firmados y rotos. En total, unas 5.000 muertes y 60.000 personas desplazadas. No fue una guerra convencional con frentes y batallas. Fue una herida que nunca cerraba del todo.</p>
+        <p>El problema para el turismo fue que las alertas de viaje de Francia, Reino Unido y Estados Unidos marcaban toda Casamance con el mismo color rojo, sin distinguir entre Ziguinchor ciudad, que era segura, y las zonas rurales del este y la frontera con Guinea-Bisáu, donde sí había actividad real. Eso mató el turismo de la región durante décadas y explica por qué tiene una infraestructura turística tan subdesarrollada para lo que ofrece.</p>
+        <p>El último incidente armado serio fue en enero de 2022, cuando una facción del MFDC atacó a soldados senegaleses en la frontera con Gambia. Desde entonces el conflicto está prácticamente extinto: el MFDC ha perdido apoyos, armas y relevancia. Ziguinchor hoy es una ciudad tranquila. Pero la identidad que generó ese conflicto sigue siendo muy real. Cuando alguien de aquí dice que es de Casamance, no está diciendo que es del sur de Senegal.</p>
+
+        <h4>Lo que vais a notar nada más llegar</h4>
+        <p>Casamance es perceptiblemente distinta al norte. Más verde, más tranquila, con un ritmo diferente. La mezcla religiosa es visible: hay iglesias junto a mezquitas junto a bosques sagrados. La gente es más reservada con los extranjeros que en Dakar, no por hostilidad sino porque el turismo nunca ha llegado aquí con la misma fuerza y la relación con el visitante es más cauta, más en sus propios términos.</p>
+        <p>Ziguinchor como ciudad tiene una capa portuguesa, una francesa y una diola encima de todo. Las tres conviven en la arquitectura, en los nombres de las calles, en la comida. Es una ciudad pequeña para ser capital de región, sin las tensiones ni el ritmo frenético de Dakar. Eso es exactamente lo que la hace interesante.</p>
+      </div>
+    </details>
+
+    <details class="guide essay">
+      <summary><span class="pin">Contexto</span><span class="g-t">Gambia</span><span class="chev">+</span></summary>
+      <div class="g-body">
+        <h4>El país más absurdo del mapa</h4>
+        <p class="drop">Gambia es una línea. Tiene 48 kilómetros de ancho en su punto más ancho y 470 de largo. Está completamente rodeada por Senegal salvo en el lado donde se abre al océano Atlántico. No tiene montañas, no tiene lago, no tiene ningún accidente geográfico que justifique su existencia como país separado. Existe por una razón puramente colonial: los británicos querían el río Gambia.</p>
+        <p>En el siglo XVII los británicos establecieron una factoría comercial en la isla de James, en medio del río, y fueron extendiendo su control sobre ambas orillas río arriba. Lo que controlaban era el agua, no la tierra. Francia tenía todo lo que rodeaba esas orillas: el territorio que hoy es Senegal. En la Conferencia de Berlín de 1885 se legalizó el statu quo y Gambia quedó fijada como colonia británica rodeada por colonia francesa.</p>
+        <p>Hay un momento de 1889 que explica mejor que cualquier libro de historia cómo funcionaba el reparto colonial: un diplomático francés y uno británico se sentaron en París con un mapa y un compás, trazaron un arco de 10 kilómetros a ambos lados del río desde su desembocadura, y dijeron: eso es Gambia. Punto. No fueron al terreno. No preguntaron a nadie. La frontera divide hoy etnias, aldeas, familias y mercados que llevan siglos funcionando como una sola unidad.</p>
+
+        <h4>El río lo es todo</h4>
+        <p>El río Gambia no es solo geográfico. Durante siglos fue la autopista del comercio interior de toda África occidental. El oro y las nueces de cola bajaban por el río hasta los barcos europeos en la desembocadura. Los esclavos también. Gambia fue uno de los puntos de tránsito del comercio transatlántico de esclavos: se calcula que entre 3 y 5 millones de personas pasaron por el río Gambia o sus afluentes camino del Atlántico. James Island, la pequeña fortaleza británica en medio del río a la que podéis hacer una excursión opcional desde Banjul, fue uno de los últimos puntos de tierra africana que vieron muchos de ellos.</p>
+        <p>El río tiene hoy una importancia completamente distinta: es el ecosistema que sostiene buena parte de la vida del país. Los manglares de su estuario, los humedales del Tanbi Wetland Complex cerca de Banjul, los bancos de peces que alimentan a las comunidades pesqueras. Cuando hagáis la piragua al amanecer por el Tanbi o por el río, lo que estáis viendo es eso: un sistema que lleva miles de años funcionando.</p>
+
+        <h4>Esclavitud, griots y la memoria de Kunta Kinte</h4>
+        <p>En 1977 Alex Haley publicó Roots, una novela y posterior serie de televisión americana que siguió el rastro de su familia hasta un joven de la aldea de Juffureh, al norte de Gambia, llamado Kunta Kinte, capturado en 1767 y vendido como esclavo a Virginia. La serie la vieron más de 100 millones de personas en Estados Unidos. De un día para otro, Gambia se convirtió en un destino de peregrinación para afroamericanos buscando sus raíces.</p>
+        <p>La historia de Haley tiene imprecisiones documentadas: algunos historiadores cuestionan partes de la genealogía, y hay evidencias de que algunos pasajes mezclan fuentes distintas. Pero la reacción que generó fue real. El pueblo de Juffureh, a 45 minutos de Banjul en piragua o coche, recibe todavía hoy visitantes que vienen a ver el lugar de origen de Kunta Kinte. Si os acercáis, la figura que encontraréis es la del griot de la familia Kouyaté, guardianes de la historia oral de generaciones de la zona, que llevan décadas recitando la genealogía a visitantes de todo el mundo. Es un negocio turístico, sí, pero es también un griot real haciendo lo que los griots han hecho siempre: mantener la memoria viva cuando no hay documentos escritos.</p>
+
+        <h4>La independencia más corta de África y la integración que no fue</h4>
+        <p>Gambia se independizó en 1965 bajo Dawda Jawara, el primer y único primer ministro de la historia colonial gambiana. Fue una independencia tranquila, sin guerra, sin revolución. Jawara gobernó durante casi treinta años con una democracia razonablemente funcional para los estándares de la región.</p>
+        <p>En 1981 hubo un intento de golpe de estado mientras Jawara estaba en Londres asistiendo a la boda del Príncipe Carlos. El golpe lo aplastaron tropas senegalesas, no gambianas. A cambio, en 1982 se creó la Senegambia Confederation, un intento de unión política y económica entre los dos países que sobre el papel tenía sentido: misma etnia a ambos lados de la frontera, economías complementarias, imposibilidad geográfica de que Gambia funcione sin acceso al interior senegalés. La confederación duró siete años. Se disolvió en 1989 porque ninguna de las dos partes estaba realmente dispuesta a ceder soberanía. La frontera volvió a ser frontera.</p>
+        <p>En 1994, Jawara fue derrocado en un golpe sin sangre mientras estaba de viaje. El hombre que lo depuso tenía 29 años, era oficial de bajo rango en el ejército gambiano, y se llamaba Yahya Jammeh.</p>
+
+        <h4>Veintidós años de Jammeh</h4>
+        <p>Jammeh gobernó Gambia de 1994 a 2017. Es una figura difícil de resumir: megalómano, violento, errático, pero también con un apoyo popular real durante años en un país donde la mayoría de la población es rural y las promesas de infraestructura y desarrollo básico tienen peso electoral. Se proclamó a sí mismo curandero capaz de curar el sida y la diabetes con hierbas. Cambió el nombre oficial del país de «Republic of The Gambia» a «Islamic Republic of The Gambia» en 2015 sin consultar al parlamento. Declaró que gobernaría «mil millones de años» si Allah lo quería.</p>
+        <p>Lo más relevante para entender el país que vais a visitar es lo que pasó al final: en diciembre de 2016 perdió las elecciones frente a Adama Barrow, un candidato de oposición que había sido vendedor de seguros y trabajador en un supermercado en Londres. Jammeh primero aceptó los resultados, luego los impugnó, luego se negó a marcharse. En enero de 2017 tropas de la ECOWAS (la comunidad económica de estados de África occidental, lideradas por Senegal) entraron en Gambia. Jammeh cogió un avión y se fue a Guinea Ecuatorial, donde vive todavía. Fue uno de los pocos casos en la historia reciente de África en que una intervención regional forzó la salida de un dictador sin guerra.</p>
+        <p>Desde entonces Gambia está en un proceso de transición bastante frágil: hay una comisión de verdad y reconciliación documentando los crímenes de la era Jammeh, hay debates sobre si juzgarle o no, y hay un país que todavía procesa veintidós años de régimen. Lo vais a notar en conversaciones: la gente habla de «el tiempo de Jammeh» con una mezcla de alivio y cautela.</p>
+
+        <h4>La Gambia que vais a ver</h4>
+        <p>Étnicamente el país es diverso aunque en un espacio pequeño: los mandinka son el grupo más numeroso, con los fula, wólof, jola y serer presentes también. La religión es mayoritariamente islámica (más del 95%), pero con el mismo carácter sufí y no rigorista del Senegal vecino. La convivencia es real y visible.</p>
+        <p>Banjul, la capital, es probablemente la capital más pequeña y más tranquila de África occidental. Tiene 35.000 habitantes. Es una ciudad en proceso de deterioro lento pero con una arquitectura colonial de época krio de las que quedan pocas en la región: balcones de hierro forjado, fachadas con claraboyas, casas de dos plantas que mezclan influencia caribeña y africana traída por familias liberadas de la esclavitud que llegaron de Sierra Leona en el siglo XIX.</p>
+        <p>El contraste entre Banjul y Serrekunda, la ciudad real donde vive la gente, es total. Serrekunda no es la capital pero concentra más del doble de la población del país: es caótica, viva, ruidosa, con un mercado que se ha comido el barrio entero. Es donde ocurre Gambia de verdad.</p>
+        <p>La economía gambiana depende de tres cosas: el turismo (principalmente de europeos del norte buscando sol en invierno, los llamados «bumsters» que rodean los hoteles de Kololi son el síntoma más visible de esa dependencia), la agricultura (cacahuete, fundamentalmente) y las remesas de la diáspora. El turismo de sol y playa se concentra en Kololi y la Senegambia Strip: hoteles de resort, bares nocturnos, una escena que no tiene absolutamente nada que ver con el país real. Cuando os digo que vale la pena tomar algo en el Senegambia Beach Hotel para ver el contraste, es exactamente eso: el contraste con todo lo demás que vais a ver.</p>
+
+        <h4>Otros datos curiosos sobre Gambia</h4>
+        <ul class="facts">
+          <li>Durante la época colonial, la economía gambiana dependía casi en exclusiva del cacahuete. Llegó a llamarse «the groundnut colony». Hoy el cacahuete sigue siendo el principal cultivo de exportación. En más de un siglo la estructura económica no ha cambiado de forma sustancial.</li>
+          <li>Jammeh, antes de irse, vació las arcas del estado. Se llevó unos 11 millones de dólares en efectivo y se cargó decenas de vehículos gubernamentales en un barco junto con muebles de palacio. El nuevo gobierno lo documentó todo y lo reclamó formalmente. Recuperaron muy poco.</li>
+          <li>La esperanza de vida en Gambia es de 62 años.</li>
+          <li>El país tiene una diáspora enorme en España, Italia y Reino Unido. En algunas aldeas del interior, más del 40% de los hombres jóvenes se han ido. Los que quedan son niños, mujeres y ancianos. Las remesas que mandan son literalmente lo que sostiene a las familias.</li>
+          <li>La lucha tradicional gambiana comparte raíces con el laamb senegalés pero tiene sus propias variantes. Si caéis fin de semana en Serrekunda y hay combates en la arena, es uno de esos espectáculos que no se organizan para turistas.</li>
+          <li>Las ostras de los manglares del estuario son un alimento básico en las comunidades pesqueras. Las mujeres las recolectan a mano con la marea baja y las ahúman en las orillas. El proceso es el mismo desde hace siglos.</li>
+          <li>El río Gambia alberga una de las pocas poblaciones de hipopótamos del África occidental costera, río arriba. No los vais a ver en Banjul, pero existen.</li>
+          <li>El nombre «Gambia» probablemente viene de «Cami Yaa», que en mandinka significa «río». El país se llama El Río.</li>
+          <li>El Arco 22 de Banjul fue construido para conmemorar el golpe de Jammeh en 1994. Subir a la cúspide cuesta alrededor de 1€ y da vistas sobre Banjul y el río.</li>
+          <li>Durante los veintidós años de Jammeh, Gambia tuvo uno de los servicios de inteligencia más temidos de la región. La NIA (National Intelligence Agency) operaba con total impunidad. Hoy se llama State Intelligence Services y está en proceso de reforma, pero mucha gente todavía baja la voz al mencionarla.</li>
+          <li>Gambia fue el primer país africano en retirarse de la Commonwealth británica, en 2013, cuando Jammeh la calificó de «institución neocolonial». Reingresó en 2018, un año después de que él se fuera.</li>
+          <li>El turismo de «roots» generado por la serie Roots de Alex Haley sigue siendo una industria en sí mismo. Juffureh, el pueblo de Kunta Kinte, recibe visitas de afroamericanos buscando conexión con sus ancestros desde los años 70. Es probablemente el único pueblo de África que debe su fama internacional a una serie de televisión americana.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="big">Teranga</div>
+      <div class="mono">Senegal &amp; Gambia · 9–28 julio 2026 · Laren &amp; Naroa</div>
+    </div>
+    <div class="mono" style="text-align:right">Última actualización manual<br>Itinerario en construcción · v1</div>
+  </div>
+</footer>
+
+<script>
+  // nav highlight
+  const links=[...document.querySelectorAll('nav a')];
+  const map=links.map(a=>({a,el:document.querySelector(a.getAttribute('href'))})).filter(x=>x.el);
+  const obs=new IntersectionObserver((es)=>{
+    es.forEach(e=>{if(e.isIntersecting){
+      links.forEach(l=>l.style.background='');
+      const m=map.find(x=>x.el===e.target);
+      if(m)m.a.style.background='rgba(244,237,221,.16)';
+    }});
+  },{rootMargin:'-45% 0px -50% 0px'});
+  map.forEach(x=>obs.observe(x.el));
+
+  // accordion: close others in the itinerary for tidiness (optional, keep multiple open in guides)
+  document.querySelectorAll('.days .day').forEach(d=>{
+    d.addEventListener('toggle',()=>{ /* independent toggles, no forced close */ });
+  });
+</script>
+</body>
+</html>
